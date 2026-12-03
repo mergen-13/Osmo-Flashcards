@@ -418,8 +418,8 @@ describe('Zekimo Customization System (7 Themes, Font Pairings, Validation & Per
     });
 
     const defaults = getDefaultCustomization();
-    expect(defaults.visualTheme).toBe('frutiger-aero');
-    expect(defaults.fontFamily).toBe('nunito-sans');
+    expect(defaults.visualTheme).toBe('risograph');
+    expect(defaults.fontFamily).toBe('space-grotesk');
     expect(defaults.fontOverride).toBe(false);
     expect(loadCustomizationSettings()).toEqual(defaults);
 
@@ -483,8 +483,8 @@ describe('Zekimo Customization System (7 Themes, Font Pairings, Validation & Per
       }),
     );
     const sanitized = loadCustomizationSettings();
-    expect(sanitized.visualTheme).toBe('frutiger-aero');
-    expect(sanitized.fontFamily).toBe('nunito-sans');
+    expect(sanitized.visualTheme).toBe('risograph');
+    expect(sanitized.fontFamily).toBe('space-grotesk');
     expect(sanitized.fontOverride).toBe(false);
     expect(sanitized.accentColor).toBe(defaults.accentColor);
     expect(sanitized.glassOpacity).toBe(95);

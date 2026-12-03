@@ -11,11 +11,13 @@ import {
 import type { ThemeMode } from '../types/vocab';
 
 const THEME_LOOK_RESET_KEY = 'osmo_theme_look_reset_v1';
+const DEFAULT_THEME_MOVE_KEY = 'osmo_default_theme_v2';
 import {
   applyCustomizationToDom,
   clampNumber,
   detectSystemReducedMotion,
   getDefaultCustomization,
+  PREVIOUS_DEFAULT_THEME_ID,
   getThemeDefaultFont,
   getThemeMeta,
   loadBackgroundImageFromIdb,
@@ -70,7 +72,26 @@ const ThemeContext = createContext<ThemeContextValue | null>(null);
 
 export function ThemeProvider({ children }: { children: ReactNode }) {
   const [settings, setSettings] = useState<CustomizationSettings>(() => {
-    const loaded = loadCustomizationSettings();
+    let loaded = loadCustomizationSettings();
+    // One-time: the default look changed. Anyone still on the old default gets the new one;
+    // they can switch back in Settings and it stays.
+    try {
+      if (typeof localStorage !== 'undefined' && !localStorage.getItem(DEFAULT_THEME_MOVE_KEY)) {
+        localStorage.setItem(DEFAULT_THEME_MOVE_KEY, '1');
+        if (loaded.visualTheme === PREVIOUS_DEFAULT_THEME_ID && loaded.backgroundPreset !== 'custom-upload') {
+          const defaults = getDefaultCustomization();
+          loaded = {
+            ...defaults,
+            animationsEnabled: loaded.animationsEnabled,
+            fontOverride: loaded.fontOverride,
+            fontFamily: loaded.fontOverride ? loaded.fontFamily : defaults.fontFamily,
+          };
+          saveCustomizationSettings(loaded);
+        }
+      }
+    } catch {
+      // storage blocked: keep what we loaded
+    }
     // One-time: bring back each theme's own background, colours and glass for people whose
     // saved tweaks were hiding them (bubbles, paper texture, colour blobs).
     try {

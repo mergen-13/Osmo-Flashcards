@@ -107,8 +107,8 @@ export const VISUAL_THEMES: ThemeMeta[] = [
     id: 'osmo',
     nameEn: 'Zekimo',
     nameTr: 'Zekimo',
-    taglineEn: 'Chunky · Playful · Default',
-    taglineTr: 'Tombul · Eğlenceli · Varsayılan',
+    taglineEn: 'Chunky · Playful · Solid',
+    taglineTr: 'Tombul · Eğlenceli · Düz',
     descriptionEn:
       'Thick outlines, buttons that press down, rounded bold type. Light mode is bright, dark mode is soft charcoal.',
     descriptionTr:
@@ -397,9 +397,13 @@ export function detectSystemReducedMotion(): boolean {
   return window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 }
 
+/** The look a new visitor gets. */
+export const DEFAULT_THEME_ID: VisualThemeId = 'risograph';
+/** What it was before; people still on it are moved to the new default once (see ThemeContext). */
+export const PREVIOUS_DEFAULT_THEME_ID: VisualThemeId = 'frutiger-aero';
+
 export function getDefaultCustomization(): CustomizationSettings {
-  // Default look: Frutiger Aero in light mode (see ThemeContext)
-  const defaultTheme = VISUAL_THEMES.find((theme) => theme.id === 'frutiger-aero') ?? VISUAL_THEMES[0];
+  const defaultTheme = VISUAL_THEMES.find((theme) => theme.id === DEFAULT_THEME_ID) ?? VISUAL_THEMES[0];
   return {
     visualTheme: defaultTheme.id,
     fontFamily: defaultTheme.defaultFont,
