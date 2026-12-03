@@ -620,7 +620,8 @@ export function HomeView({
             </div>
           </div>
         )}
-        <div className={`grid grid-cols-2 gap-3 sm:grid-cols-3 sm:gap-4 ${pinnedItems.length === 0 ? 'hidden' : ''}`}>
+        {/* the "+" boxes are always there, even before anything is pinned */}
+        <div className="grid grid-cols-2 gap-3 sm:grid-cols-3 sm:gap-4">
           {Array.from({ length: slotCount }, (_, i) => {
             const item = pinnedItems[i];
             if (!item) {
