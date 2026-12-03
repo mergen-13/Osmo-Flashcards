@@ -1,8 +1,8 @@
 # Builds the site on every push and publishes it to GitHub Pages (the newest push wins).
 #
-# Address: https://<user>.github.io/<repo>/ by default. To serve it from our own domain, set the
-# repository variable SITE_DOMAIN (Settings → Secrets and variables → Actions → Variables),
-# for example to zekimo.com, AFTER the domain's DNS points at GitHub Pages.
+# Address: https://zekimo.com (its DNS points at GitHub Pages). Copies of this repository
+# (forks) publish to https://<user>.github.io/<repo>/ instead, unless they set their own
+# SITE_DOMAIN repository variable.
 name: Deploy site
 
 on:
@@ -16,6 +16,9 @@ permissions:
 concurrency:
   group: pages
   cancel-in-progress: true
+
+env:
+  SITE_DOMAIN: ${{ vars.SITE_DOMAIN || (github.repository == 'mergen-13/Osmo-Flashcards' && 'zekimo.com') || '' }}
 
 jobs:
   deploy:
@@ -31,7 +34,7 @@ jobs:
 
       - run: npm run build
         env:
-          VITE_BASE: ${{ vars.SITE_DOMAIN && '/' || format('/{0}/', github.event.repository.name) }}
+          VITE_BASE: ${{ env.SITE_DOMAIN && '/' || format('/{0}/', github.event.repository.name) }}
           VITE_DONATE_URL: ${{ vars.VITE_DONATE_URL }}
           VITE_SUPABASE_URL: ${{ vars.VITE_SUPABASE_URL }}
           VITE_SUPABASE_ANON_KEY: ${{ vars.VITE_SUPABASE_ANON_KEY }}
@@ -39,7 +42,6 @@ jobs:
       - name: Publish to the gh-pages branch
         env:
           TOKEN: ${{ secrets.GITHUB_TOKEN }}
-          SITE_DOMAIN: ${{ vars.SITE_DOMAIN }}
         run: |
           cd dist
           touch .nojekyll
