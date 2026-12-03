@@ -1,0 +1,64 @@
+{
+ "cards": [
+  {
+   "front": "Bacterium",
+   "back": "Single cell without a nucleus; its DNA floats in the cytoplasm",
+   "image": "servier/microbes-bacterium.webp"
+  },
+  {
+   "front": "Plasmid",
+   "back": "Small ring of DNA in bacteria, separate from the chromosome; often carries resistance genes",
+   "image": "servier/microbes-plasmid.webp"
+  },
+  {
+   "front": "Bacteriophage",
+   "back": "Virus that infects bacteria by injecting its DNA through a tail",
+   "image": "servier/microbes-bacteriophage.webp"
+  },
+  {
+   "front": "SARS-CoV-2",
+   "back": "Coronavirus that causes COVID-19; spike proteins stud its surface",
+   "image": "servier/microbes-sars-cov-2.webp"
+  },
+  {
+   "front": "Influenza virus",
+   "back": "Enveloped RNA virus that causes the flu",
+   "image": "servier/microbes-influenza-virus.webp"
+  },
+  {
+   "front": "HIV",
+   "back": "Retrovirus that infects helper T cells and causes AIDS",
+   "image": "servier/microbes-hiv.webp"
+  },
+  {
+   "front": "Adenovirus",
+   "back": "DNA virus with a 20-sided shell; causes colds and eye infections",
+   "image": "servier/microbes-adenovirus.webp"
+  },
+  {
+   "front": "Tobacco mosaic virus",
+   "back": "Rod-shaped plant virus; the first virus ever discovered",
+   "image": "servier/microbes-tobacco-mosaic-virus.webp"
+  },
+  {
+   "front": "Herpes simplex virus",
+   "back": "DNA virus that causes cold sores and stays hidden in nerve cells",
+   "image": "servier/microbes-herpes-simplex-virus.webp"
+  },
+  {
+   "front": "Hepatitis B virus",
+   "back": "DNA virus that infects the liver",
+   "image": "servier/microbes-hepatitis-b-virus.webp"
+  },
+  {
+   "front": "Candida albicans",
+   "back": "Yeast that lives on the body and can cause thrush",
+   "image": "servier/microbes-candida-albicans.webp"
+  },
+  {
+   "front": "Aspergillus",
+   "back": "Mould whose spores can infect the lungs of people with weak immunity",
+   "image": "servier/microbes-aspergillus.webp"
+  }
+ ]
+}

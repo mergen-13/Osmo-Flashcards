@@ -1,0 +1,74 @@
+{
+  "version": 1,
+  "createdAt": "2026-12-01T14:01:45.402Z",
+  "sourceName": "spanish-15k_627fb3ab.csv",
+  "totalEntries": 14998,
+  "levels": {
+    "A1": {
+      "level": "A1",
+      "count": 823,
+      "nounCount": 413,
+      "verbCount": 179,
+      "adjectiveCount": 85,
+      "curatedCount": 582,
+      "frequencyCount": 241,
+      "minRank": 1,
+      "maxRank": 41183
+    },
+    "A2": {
+      "level": "A2",
+      "count": 1596,
+      "nounCount": 1037,
+      "verbCount": 301,
+      "adjectiveCount": 176,
+      "curatedCount": 1042,
+      "frequencyCount": 554,
+      "minRank": 8,
+      "maxRank": 49499
+    },
+    "B1": {
+      "level": "B1",
+      "count": 1931,
+      "nounCount": 1008,
+      "verbCount": 480,
+      "adjectiveCount": 332,
+      "curatedCount": 850,
+      "frequencyCount": 1081,
+      "minRank": 20,
+      "maxRank": 49814
+    },
+    "B2": {
+      "level": "B2",
+      "count": 3235,
+      "nounCount": 1788,
+      "verbCount": 578,
+      "adjectiveCount": 601,
+      "curatedCount": 1385,
+      "frequencyCount": 1850,
+      "minRank": 4,
+      "maxRank": 49962
+    },
+    "C1": {
+      "level": "C1",
+      "count": 3795,
+      "nounCount": 2109,
+      "verbCount": 606,
+      "adjectiveCount": 812,
+      "curatedCount": 1207,
+      "frequencyCount": 2588,
+      "minRank": 24,
+      "maxRank": 49935
+    },
+    "C2": {
+      "level": "C2",
+      "count": 3618,
+      "nounCount": 1971,
+      "verbCount": 574,
+      "adjectiveCount": 815,
+      "curatedCount": 1241,
+      "frequencyCount": 2377,
+      "minRank": 77,
+      "maxRank": 49986
+    }
+  }
+}

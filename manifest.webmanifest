@@ -1,0 +1,18 @@
+{
+  "name": "Zekimo — flashcards that stick",
+  "short_name": "Zekimo",
+  "description": "Ready-made flashcard decks, spaced repetition, games, and decks made by the community.",
+  "id": "./",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#0B63CE",
+  "theme_color": "#0B63CE",
+  "categories": ["education"],
+  "icons": [
+    { "src": "app-icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "app-icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "app-icons/maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}

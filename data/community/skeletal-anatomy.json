@@ -1,0 +1,154 @@
+{
+ "cards": [
+  {
+   "front": "Frontal bone",
+   "back": "Forehead bone; forms the front of the skull",
+   "image": "servier/bone-frontal-bone.webp"
+  },
+  {
+   "front": "Parietal bone",
+   "back": "Pair of bones forming the top and sides of the skull",
+   "image": "servier/bone-parietal-bone.webp"
+  },
+  {
+   "front": "Temporal bone",
+   "back": "Side of the skull around the ear",
+   "image": "servier/bone-temporal-bone.webp"
+  },
+  {
+   "front": "Zygomatic bone",
+   "back": "Cheekbone",
+   "image": "servier/bone-zygomatic-bone.webp"
+  },
+  {
+   "front": "Maxilla",
+   "back": "Upper jaw bone; holds the upper teeth",
+   "image": "servier/bone-maxilla.webp"
+  },
+  {
+   "front": "Mandible",
+   "back": "Lower jaw bone; the only skull bone that moves",
+   "image": "servier/bone-mandible.webp"
+  },
+  {
+   "front": "Nasal bone",
+   "back": "Small bones forming the bridge of the nose",
+   "image": "servier/bone-nasal-bone.webp"
+  },
+  {
+   "front": "Cervical vertebrae",
+   "back": "The 7 neck vertebrae (C1–C7)",
+   "image": "servier/bone-cervical-vertebrae.webp"
+  },
+  {
+   "front": "Thoracic vertebrae",
+   "back": "The 12 upper-back vertebrae that the ribs attach to (T1–T12)",
+   "image": "servier/bone-thoracic-vertebrae.webp"
+  },
+  {
+   "front": "Lumbar vertebrae",
+   "back": "The 5 large lower-back vertebrae (L1–L5)",
+   "image": "servier/bone-lumbar-vertebrae.webp"
+  },
+  {
+   "front": "Sacrum",
+   "back": "Triangle of 5 fused vertebrae at the back of the pelvis",
+   "image": "servier/bone-sacrum.webp"
+  },
+  {
+   "front": "Coccyx",
+   "back": "Tailbone; small fused bones at the very bottom of the spine",
+   "image": "servier/bone-coccyx.webp"
+  },
+  {
+   "front": "Clavicle",
+   "back": "Collarbone; joins the breastbone to the shoulder",
+   "image": "servier/bone-clavicle.webp"
+  },
+  {
+   "front": "Scapula",
+   "back": "Shoulder blade; flat triangular bone of the upper back",
+   "image": "servier/bone-scapula.webp"
+  },
+  {
+   "front": "Sternum",
+   "back": "Breastbone; flat bone in the middle of the chest",
+   "image": "servier/bone-sternum.webp"
+  },
+  {
+   "front": "Ribs",
+   "back": "12 pairs of curved bones that protect the heart and lungs",
+   "image": "servier/bone-ribs.webp"
+  },
+  {
+   "front": "Humerus",
+   "back": "Upper arm bone, from the shoulder to the elbow",
+   "image": "servier/bone-humerus.webp"
+  },
+  {
+   "front": "Radius",
+   "back": "Forearm bone on the thumb side",
+   "image": "servier/bone-radius.webp"
+  },
+  {
+   "front": "Ulna",
+   "back": "Forearm bone on the little-finger side",
+   "image": "servier/bone-ulna.webp"
+  },
+  {
+   "front": "Carpals",
+   "back": "The 8 small wrist bones",
+   "image": "servier/bone-carpals.webp"
+  },
+  {
+   "front": "Metacarpals",
+   "back": "The 5 bones of the palm",
+   "image": "servier/bone-metacarpals.webp"
+  },
+  {
+   "front": "Phalanges (hand)",
+   "back": "The 14 finger bones",
+   "image": "servier/bone-phalanges-hand.webp"
+  },
+  {
+   "front": "Hip bone (os coxae)",
+   "back": "Pelvic bone made of the fused ilium, ischium and pubis",
+   "image": "servier/bone-hip-bone-os-coxae.webp"
+  },
+  {
+   "front": "Femur",
+   "back": "Thigh bone; the longest and strongest bone in the body",
+   "image": "servier/bone-femur.webp"
+  },
+  {
+   "front": "Patella",
+   "back": "Kneecap",
+   "image": "servier/bone-patella.webp"
+  },
+  {
+   "front": "Tibia",
+   "back": "Shinbone; the larger, inner bone of the lower leg",
+   "image": "servier/bone-tibia.webp"
+  },
+  {
+   "front": "Fibula",
+   "back": "Thin outer bone of the lower leg",
+   "image": "servier/bone-fibula.webp"
+  },
+  {
+   "front": "Tarsals",
+   "back": "The 7 ankle bones, including the heel bone (calcaneus)",
+   "image": "servier/bone-tarsals.webp"
+  },
+  {
+   "front": "Metatarsals",
+   "back": "The 5 long bones of the foot",
+   "image": "servier/bone-metatarsals.webp"
+  },
+  {
+   "front": "Phalanges (foot)",
+   "back": "The 14 toe bones",
+   "image": "servier/bone-phalanges-foot.webp"
+  }
+ ]
+}

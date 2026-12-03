@@ -1,0 +1,54 @@
+{
+ "cards": [
+  {
+   "front": "Nasal cavity",
+   "back": "Space behind the nose that warms, moistens and filters air",
+   "image": "servier/respiratory-system-nasal-cavity.webp"
+  },
+  {
+   "front": "Pharynx",
+   "back": "Throat; shared passage for air and food",
+   "image": "servier/respiratory-system-pharynx.webp"
+  },
+  {
+   "front": "Larynx",
+   "back": "Voice box; holds the vocal cords and guards the airway",
+   "image": "servier/respiratory-system-larynx.webp"
+  },
+  {
+   "front": "Trachea",
+   "back": "Windpipe; tube held open by C-shaped rings of cartilage",
+   "image": "servier/respiratory-system-trachea.webp"
+  },
+  {
+   "front": "Main bronchus",
+   "back": "One of the two branches of the trachea, one into each lung",
+   "image": "servier/respiratory-system-main-bronchus.webp"
+  },
+  {
+   "front": "Bronchiole",
+   "back": "Small airway without cartilage leading to the alveoli",
+   "image": "servier/respiratory-system-bronchiole.webp"
+  },
+  {
+   "front": "Alveoli",
+   "back": "Tiny air sacs where oxygen enters the blood and carbon dioxide leaves",
+   "image": "servier/respiratory-system-alveoli.webp"
+  },
+  {
+   "front": "Lungs",
+   "back": "Pair of spongy organs in the chest where gas exchange happens",
+   "image": "servier/respiratory-system-lungs.webp"
+  },
+  {
+   "front": "Lobes of the lungs",
+   "back": "The right lung has three lobes, the left lung two",
+   "image": "servier/respiratory-system-lobes-of-the-lungs.webp"
+  },
+  {
+   "front": "Diaphragm",
+   "back": "Dome-shaped muscle under the lungs; it flattens to pull air in",
+   "image": "servier/respiratory-system-diaphragm.webp"
+  }
+ ]
+}

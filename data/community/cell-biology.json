@@ -1,0 +1,100 @@
+{
+ "cards": [
+  {
+   "front": "Nucleus",
+   "back": "Holds the cell's DNA and controls the cell's activities",
+   "image": "servier/cell-nucleus.webp"
+  },
+  {
+   "front": "Nucleolus",
+   "back": "Spot inside the nucleus where ribosomes are made",
+   "image": "servier/cell-nucleolus.webp"
+  },
+  {
+   "front": "Cell membrane",
+   "back": "Thin double layer of lipids that controls what enters and leaves the cell",
+   "image": "servier/cell-cell-membrane.webp"
+  },
+  {
+   "front": "Cytoplasm",
+   "back": "Jelly-like fluid that fills the cell and holds the organelles",
+   "image": "servier/cell-cytoplasm.webp"
+  },
+  {
+   "front": "Mitochondrion",
+   "back": "Makes ATP, the cell's energy, through cellular respiration",
+   "image": "servier/cell-mitochondrion.webp"
+  },
+  {
+   "front": "Ribosome",
+   "back": "Builds proteins from amino acids by reading mRNA",
+   "image": "servier/cell-ribosome.webp"
+  },
+  {
+   "front": "Rough endoplasmic reticulum",
+   "back": "Folded membranes covered in ribosomes; makes and folds proteins",
+   "image": "servier/cell-rough-endoplasmic-reticulum.webp"
+  },
+  {
+   "front": "Smooth endoplasmic reticulum",
+   "back": "Membranes without ribosomes; makes lipids and removes toxins",
+   "image": "servier/cell-smooth-endoplasmic-reticulum.webp"
+  },
+  {
+   "front": "Golgi apparatus",
+   "back": "Sorts, packages and ships proteins and lipids",
+   "image": "servier/cell-golgi-apparatus.webp"
+  },
+  {
+   "front": "Lysosome",
+   "back": "Sac of enzymes that breaks down waste and worn-out parts",
+   "image": "servier/cell-lysosome.webp"
+  },
+  {
+   "front": "Peroxisome",
+   "back": "Breaks down fatty acids and gets rid of hydrogen peroxide"
+  },
+  {
+   "front": "Vacuole",
+   "back": "Storage sac; in plants one large central vacuole keeps the cell firm",
+   "image": "servier/cell-vacuole.webp"
+  },
+  {
+   "front": "Chloroplast",
+   "back": "Plant organelle where photosynthesis turns light into sugar"
+  },
+  {
+   "front": "Cell wall",
+   "back": "Stiff outer layer of plant, fungal and bacterial cells"
+  },
+  {
+   "front": "Cytoskeleton",
+   "back": "Network of protein fibres that gives the cell shape and moves things",
+   "image": "servier/cell-cytoskeleton.webp"
+  },
+  {
+   "front": "Centriole",
+   "back": "Pair of tube bundles that helps pull chromosomes apart in animal cell division",
+   "image": "servier/cell-centriole.webp"
+  },
+  {
+   "front": "Cilia",
+   "back": "Short hair-like parts that beat to move the cell or fluid past it",
+   "image": "servier/cell-cilia.webp"
+  },
+  {
+   "front": "Flagellum",
+   "back": "Long whip-like tail that moves the cell",
+   "image": "servier/cell-flagellum.webp"
+  },
+  {
+   "front": "Vesicle",
+   "back": "Small membrane bubble that carries materials around or out of the cell",
+   "image": "servier/cell-vesicle.webp"
+  },
+  {
+   "front": "Plasmodesmata",
+   "back": "Channels through plant cell walls that connect neighbouring cells"
+  }
+ ]
+}

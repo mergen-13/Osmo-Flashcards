@@ -1,0 +1,172 @@
+{
+  "decks": [
+    {
+      "id": "featured-skeletal-anatomy",
+      "file": "skeletal-anatomy.json",
+      "title": "Skeletal anatomy",
+      "description": "The main bones of the human body, with textbook names and pictures. Pictures: Servier Medical Art (CC BY 4.0).",
+      "direction": "en-en",
+      "level": "Anatomy",
+      "author": "Zekimo",
+      "count": 30,
+      "category": "anatomy",
+      "icon": "1f9b4"
+    },
+    {
+      "id": "featured-muscular-anatomy",
+      "file": "muscular-anatomy.json",
+      "title": "Muscular anatomy",
+      "description": "The big muscles taught in anatomy class, front and back, plus muscle fibres and filaments, with pictures. Pictures: Servier Medical Art (CC BY 4.0).",
+      "direction": "en-en",
+      "level": "Anatomy",
+      "author": "Zekimo",
+      "count": 38,
+      "category": "anatomy",
+      "icon": "1f4aa"
+    },
+    {
+      "id": "featured-heart-vessels",
+      "file": "heart-vessels.json",
+      "title": "Heart and blood vessels",
+      "description": "Chambers, valves and great vessels, the conduction system, the heart wall and vessel layers, with pictures. Pictures: Servier Medical Art (CC BY 4.0).",
+      "direction": "en-en",
+      "level": "Anatomy",
+      "author": "Zekimo",
+      "count": 26,
+      "category": "anatomy",
+      "icon": "1fac0"
+    },
+    {
+      "id": "featured-nervous-system",
+      "file": "nervous-system.json",
+      "title": "Brain and nervous system",
+      "description": "Parts of the brain, its lobes and areas, the meninges and the neuron, with pictures. Pictures: Servier Medical Art (CC BY 4.0).",
+      "direction": "en-en",
+      "level": "Anatomy",
+      "author": "Zekimo",
+      "count": 34,
+      "category": "anatomy",
+      "icon": "1f9e0"
+    },
+    {
+      "id": "featured-digestive-system",
+      "file": "digestive-system.json",
+      "title": "Digestive system",
+      "description": "The digestive tract from mouth to anus, the teeth, liver and pancreas, with pictures. Pictures: Servier Medical Art (CC BY 4.0).",
+      "direction": "en-en",
+      "level": "Anatomy",
+      "author": "Zekimo",
+      "count": 34,
+      "category": "anatomy",
+      "icon": "1f37d"
+    },
+    {
+      "id": "featured-respiratory-system",
+      "file": "respiratory-system.json",
+      "title": "Respiratory system",
+      "description": "The airways from the nose to the alveoli, the lungs and the diaphragm, with pictures. Pictures: Servier Medical Art (CC BY 4.0).",
+      "direction": "en-en",
+      "level": "Anatomy",
+      "author": "Zekimo",
+      "count": 10,
+      "category": "anatomy",
+      "icon": "1fac1"
+    },
+    {
+      "id": "featured-urinary-system",
+      "file": "urinary-system.json",
+      "title": "Urinary system",
+      "description": "Kidneys, urinary tract and the parts of the nephron, with pictures. Pictures: Servier Medical Art (CC BY 4.0).",
+      "direction": "en-en",
+      "level": "Anatomy",
+      "author": "Zekimo",
+      "count": 14,
+      "category": "anatomy",
+      "icon": "1f4a7"
+    },
+    {
+      "id": "featured-reproductive-system",
+      "file": "reproductive-system.json",
+      "title": "Reproductive system",
+      "description": "Female and male reproductive organs and cells, with pictures. Pictures: Servier Medical Art (CC BY 4.0).",
+      "direction": "en-en",
+      "level": "Anatomy",
+      "author": "Zekimo",
+      "count": 9,
+      "category": "anatomy",
+      "icon": "1f9ec"
+    },
+    {
+      "id": "featured-eye-ear",
+      "file": "eye-ear.json",
+      "title": "Eye and ear",
+      "description": "Parts of the eye, the visual pathway and the ear, with pictures. Pictures: Servier Medical Art (CC BY 4.0).",
+      "direction": "en-en",
+      "level": "Anatomy",
+      "author": "Zekimo",
+      "count": 21,
+      "category": "anatomy",
+      "icon": "1f441"
+    },
+    {
+      "id": "featured-cell-biology",
+      "file": "cell-biology.json",
+      "title": "Cell biology",
+      "description": "The parts of a cell and what each one does, with pictures. Pictures: Servier Medical Art (CC BY 4.0).",
+      "direction": "en-en",
+      "level": "Biology",
+      "author": "Zekimo",
+      "count": 20,
+      "icon": "1f52c",
+      "category": "biology"
+    },
+    {
+      "id": "featured-tissues-skin",
+      "file": "tissues-skin.json",
+      "title": "Tissues and skin",
+      "description": "Types of epithelium, cell junctions, connective tissue and the layers and cells of the skin, with pictures. Pictures: Servier Medical Art (CC BY 4.0).",
+      "direction": "en-en",
+      "level": "Histology",
+      "author": "Zekimo",
+      "count": 19,
+      "category": "biology",
+      "icon": "1f9eb"
+    },
+    {
+      "id": "featured-blood-cells",
+      "file": "blood-cells.json",
+      "title": "Blood and immune cells",
+      "description": "Red and white blood cells, platelets and the immune cells, with pictures. Pictures: Servier Medical Art (CC BY 4.0).",
+      "direction": "en-en",
+      "level": "Biology",
+      "author": "Zekimo",
+      "count": 17,
+      "category": "biology",
+      "icon": "1fa78"
+    },
+    {
+      "id": "featured-microbes",
+      "file": "microbes.json",
+      "title": "Microbes and viruses",
+      "description": "Bacteria, viruses and fungi that cause disease, with pictures. Pictures: Servier Medical Art (CC BY 4.0).",
+      "direction": "en-en",
+      "level": "Biology",
+      "author": "Zekimo",
+      "count": 12,
+      "category": "biology",
+      "icon": "1f9a0"
+    },
+    {
+      "id": "featured-sat-starter",
+      "file": "sat-starter.json",
+      "title": "SAT words: starter 20",
+      "description": "Common SAT vocabulary with short plain-English definitions.",
+      "direction": "en-en",
+      "level": "SAT",
+      "author": "Zekimo",
+      "count": 20,
+      "icon": "1f393",
+      "category": "exams"
+    }
+  ]
+}
