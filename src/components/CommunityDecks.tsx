@@ -1,9 +1,11 @@
 import { useEffect, useState } from 'react';
-import { Download, Flag, Globe, Search, Sparkles, Users } from 'lucide-react';
+import { Download, EyeOff, Flag, Globe, Search, Sparkles, Users } from 'lucide-react';
 import type { StudyDirection, UiLanguage, VocabularyDeck } from '../types/vocab';
 import { DIRECTION_LABELS, t } from '../lib/i18n';
 import { cloudEnabled, fetchCommunityDecks, type CommunityDeck, type CommunitySort } from '../lib/cloud';
 import { RatingBadge, ReportDeckModal } from './CommunityModals';
+
+const HIDDEN_AUTHORS_KEY = 'osmo_hidden_authors_v1';
 
 /** Decks other learners published (online). Search, sort by rating, add, report. */
 export function CommunityDecks({
@@ -49,7 +51,27 @@ export function CommunityDecks({
     };
   }, [query, sort]);
 
-  const visible = communityDecks.filter((cd) => !decks.some((d) => d.id === `community-${cd.id}`));
+  // People you have hidden: none of their decks are shown to you again (kept on this device)
+  const [hiddenAuthors, setHiddenAuthors] = useState<string[]>(() => {
+    try {
+      const raw = JSON.parse(localStorage.getItem(HIDDEN_AUTHORS_KEY) ?? '[]') as unknown;
+      return Array.isArray(raw) ? raw.filter((x): x is string => typeof x === 'string') : [];
+    } catch {
+      return [];
+    }
+  });
+  const saveHidden = (next: string[]) => {
+    setHiddenAuthors(next);
+    try {
+      localStorage.setItem(HIDDEN_AUTHORS_KEY, JSON.stringify(next));
+    } catch {
+      // storage unavailable: hidden for this visit only
+    }
+  };
+
+  const visible = communityDecks.filter(
+    (cd) => !decks.some((d) => d.id === `community-${cd.id}`) && !hiddenAuthors.includes(cd.owner_id),
+  );
 
   return (
     <section className="space-y-3">
@@ -163,11 +185,29 @@ export function CommunityDecks({
                         <Flag className="h-3.5 w-3.5" aria-hidden="true" />
                         {t(uiLang, 'Report', 'Bildir')}
                       </button>
+                      <button
+                        type="button"
+                        onClick={() => {
+                          saveHidden([...hiddenAuthors, cd.owner_id]);
+                          setStatusMsg(
+                            t(uiLang, 'You won’t see decks from this person again.', 'Bu kişinin destelerini artık görmeyeceksin.'),
+                          );
+                        }}
+                        className="inline-flex items-center gap-1 text-xs text-slate-500 hover:text-rose-600 cursor-pointer"
+                      >
+                        <EyeOff className="h-3.5 w-3.5" aria-hidden="true" />
+                        {t(uiLang, 'Block', 'Engelle')}
+                      </button>
                     </div>
                   </div>
                 </article>
               ))}
             </div>
+          )}
+          {hiddenAuthors.length > 0 && (
+            <button type="button" onClick={() => saveHidden([])} className="text-xs text-slate-500 underline cursor-pointer">
+              {t(uiLang, `Show the ${hiddenAuthors.length} people you blocked again`, `Engellediğin ${hiddenAuthors.length} kişiyi tekrar göster`)}
+            </button>
           )}
           <p className="text-xs text-slate-500">
             {t(
