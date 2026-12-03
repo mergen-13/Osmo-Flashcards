@@ -1,3 +1,4 @@
+import { isNativeApp } from '../lib/native';
 import { useRef, useState } from 'react';
 import {
   ArrowLeft,
@@ -589,7 +590,7 @@ export function SettingsView({
             <span className="text-sm font-semibold text-slate-500">{planLabel}</span>
           </div>
         )}
-        {!pwa.installed && (
+        {!pwa.installed && !isNativeApp && (
           <div className="px-5 py-4">
             <button
               type="button"

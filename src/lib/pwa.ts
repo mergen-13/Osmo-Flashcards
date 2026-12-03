@@ -2,6 +2,7 @@
  * Installable app (PWA): registers the service worker and remembers the browser's
  * "install" prompt so Settings can offer an Install button.
  */
+import { isNativeApp } from './native';
 import { useSyncExternalStore } from 'react';
 
 interface InstallPromptEvent extends Event {
@@ -17,6 +18,8 @@ export function registerServiceWorker(): void {
   if (typeof window === 'undefined' || !('serviceWorker' in navigator)) return;
   // Not in dev (Vite serves files differently) and not inside AI Studio's preview frame
   if (import.meta.env.DEV || window.self !== window.top) return;
+  // The phone app already carries its own files
+  if (isNativeApp) return;
   window.addEventListener('load', () => {
     navigator.serviceWorker.register(`${import.meta.env.BASE_URL}sw.js`, { scope: import.meta.env.BASE_URL }).catch(() => undefined);
   });

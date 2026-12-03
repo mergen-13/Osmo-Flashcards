@@ -1,5 +1,5 @@
 {
-  "name": "osmo",
+  "name": "zekimo",
   "private": true,
   "version": "0.0.0",
   "type": "module",
@@ -15,6 +15,9 @@
     "split:spanish": "tsx scripts/split_spanish_corpus.ts"
   },
   "dependencies": {
+    "@capacitor/app": "^8.1.2",
+    "@capacitor/browser": "^9.0.2",
+    "@capacitor/core": "^9.0.0",
     "@fontsource/dm-sans": "^5.3.0",
     "@fontsource/inter": "^5.3.0",
     "@fontsource/nunito": "^5.2.0",

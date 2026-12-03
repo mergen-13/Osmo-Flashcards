@@ -8,6 +8,7 @@
  */
 import { createClient, type Session, type SupabaseClient } from '@supabase/supabase-js';
 import type { VocabularyDeck } from '../types/vocab';
+import { APP_SCHEME, isNativeApp, NATIVE_AUTH_REDIRECT } from './native';
 
 // Zekimo's Supabase project. The publishable key is meant to be public: the
 // database rules (Row Level Security in supabase/schema.sql) keep data safe.
@@ -39,21 +40,75 @@ function requireCloud(): SupabaseClient {
 // Accounts
 // ---------------------------------------------------------------------------
 
+/** Where a sign-in comes back to: this page on the web, a link only the app answers on phones. */
+function authRedirect(): string {
+  return isNativeApp ? NATIVE_AUTH_REDIRECT : window.location.origin + import.meta.env.BASE_URL;
+}
+
 /** Sends a one-time sign-in link. Works as sign-up too: new emails get an account. */
 export async function signInWithEmail(email: string): Promise<void> {
   const { error } = await requireCloud().auth.signInWithOtp({
     email,
-    options: { emailRedirectTo: window.location.origin + import.meta.env.BASE_URL },
+    options: { emailRedirectTo: authRedirect() },
   });
   if (error) throw error;
 }
 
-export async function signInWithGoogle(): Promise<void> {
-  const { error } = await requireCloud().auth.signInWithOAuth({
-    provider: 'google',
-    options: { redirectTo: window.location.origin + import.meta.env.BASE_URL },
+export type SignInProvider = 'google' | 'apple';
+
+export async function signInWithProvider(provider: SignInProvider): Promise<void> {
+  if (!isNativeApp) {
+    const { error } = await requireCloud().auth.signInWithOAuth({ provider, options: { redirectTo: authRedirect() } });
+    if (error) throw error;
+    return;
+  }
+  // Inside the phone app: Google and Apple refuse to sign in inside an app's own web view,
+  // so open the phone's browser and wait for it to hand the result back (see below).
+  const { data, error } = await requireCloud().auth.signInWithOAuth({
+    provider,
+    options: { redirectTo: authRedirect(), skipBrowserRedirect: true },
   });
   if (error) throw error;
+  if (!data?.url) throw new Error('Could not start sign-in.');
+  const { Browser } = await import('@capacitor/browser');
+  await Browser.open({ url: data.url });
+}
+
+export const signInWithGoogle = () => signInWithProvider('google');
+export const signInWithApple = () => signInWithProvider('apple');
+
+/** Finishes a sign-in that came back to the phone app as com.zekimo.app://auth#access_token=… */
+async function finishNativeSignIn(url: string): Promise<void> {
+  if (!cloud || !url.startsWith(`${APP_SCHEME}://`)) return;
+  const params = new URLSearchParams([url.split('#')[1] ?? '', (url.split('?')[1] ?? '').split('#')[0]].filter(Boolean).join('&'));
+  const access_token = params.get('access_token');
+  const refresh_token = params.get('refresh_token');
+  const code = params.get('code');
+  if (access_token && refresh_token) await cloud.auth.setSession({ access_token, refresh_token });
+  else if (code) await cloud.auth.exchangeCodeForSession(code);
+  try {
+    const { Browser } = await import('@capacitor/browser');
+    await Browser.close();
+  } catch {
+    // Android closes the browser tab by itself
+  }
+}
+
+if (cloud && isNativeApp) {
+  void import('@capacitor/app')
+    .then(({ App }) => App.addListener('appUrlOpen', ({ url }) => void finishNativeSignIn(url).catch(() => undefined)))
+    .catch(() => undefined);
+}
+
+let appleCheck: Promise<boolean> | null = null;
+/** True once "Sign in with Apple" is switched on in Supabase, so the button appears by itself. */
+export function appleSignInAvailable(): Promise<boolean> {
+  if (!cloud) return Promise.resolve(false);
+  appleCheck ??= fetch(`${SUPABASE_URL}/auth/v1/settings`, { headers: { apikey: SUPABASE_ANON_KEY } })
+    .then((res) => (res.ok ? res.json() : null))
+    .then((settings: { external?: Record<string, boolean> } | null) => settings?.external?.apple === true)
+    .catch(() => false);
+  return appleCheck;
 }
 
 export async function signOut(): Promise<void> {

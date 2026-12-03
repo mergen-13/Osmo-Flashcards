@@ -1,4 +1,4 @@
-import { useState } from 'react';
+import { useEffect, useState } from 'react';
 import type { Session } from '@supabase/supabase-js';
 import { LogOut, Mail, Moon, Settings, Sun, Trash2, X } from 'lucide-react';
 import type {
@@ -8,7 +8,7 @@ import type {
   UserProfile,
 } from '../types/vocab';
 import { t } from '../lib/i18n';
-import { cloudEnabled, deleteMyAccount, signInWithEmail, signInWithGoogle, signOut } from '../lib/cloud';
+import { appleSignInAvailable, cloudEnabled, deleteMyAccount, signInWithApple, signInWithEmail, signInWithGoogle, signOut } from '../lib/cloud';
 
 interface AuthProfileModalProps {
   isOpen: boolean;
@@ -47,6 +47,15 @@ export function AuthProfileModal({
   const [email, setEmail] = useState('');
   const [authMsg, setAuthMsg] = useState<string | null>(null);
   const [authBusy, setAuthBusy] = useState(false);
+  // "Continue with Apple" shows up once it is switched on in Supabase
+  const [appleOn, setAppleOn] = useState(false);
+  useEffect(() => {
+    let alive = true;
+    void appleSignInAvailable().then((on) => alive && setAppleOn(on));
+    return () => {
+      alive = false;
+    };
+  }, []);
   const [displayName, setDisplayName] = useState(profile.display_name);
   const [privacy, setPrivacy] = useState<PrivacySettings>(profile.privacy_settings);
   const [localUsername, setLocalUsername] = useState('');
@@ -166,6 +175,15 @@ export function AuthProfileModal({
                   </svg>
                   {t(uiLang, 'Continue with Google', 'Google ile devam et')}
                 </button>
+                {appleOn && (
+                  <button
+                    type="button"
+                    onClick={() => void signInWithApple().catch((err: Error) => setAuthMsg(err.message))}
+                    className="inline-flex w-full items-center justify-center gap-2 rounded-lg bg-black px-3 py-2.5 text-sm font-bold text-white cursor-pointer dark:bg-white dark:text-black"
+                  >
+                    {t(uiLang, 'Continue with Apple', 'Apple ile devam et')}
+                  </button>
+                )}
                 <p className="text-center text-xs text-slate-400">{t(uiLang, 'or with your email', 'ya da e-postanla')}</p>
                 <form
                   className="flex gap-2"
