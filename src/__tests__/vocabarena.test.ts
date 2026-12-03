@@ -418,8 +418,8 @@ describe('Zekimo Customization System (7 Themes, Font Pairings, Validation & Per
     });
 
     const defaults = getDefaultCustomization();
-    expect(defaults.visualTheme).toBe('risograph');
-    expect(defaults.fontFamily).toBe('space-grotesk');
+    expect(defaults.visualTheme).toBe('liquid-glass');
+    expect(defaults.fontFamily).toBe('inter');
     expect(defaults.fontOverride).toBe(false);
     expect(loadCustomizationSettings()).toEqual(defaults);
 
@@ -483,8 +483,8 @@ describe('Zekimo Customization System (7 Themes, Font Pairings, Validation & Per
       }),
     );
     const sanitized = loadCustomizationSettings();
-    expect(sanitized.visualTheme).toBe('risograph');
-    expect(sanitized.fontFamily).toBe('space-grotesk');
+    expect(sanitized.visualTheme).toBe('liquid-glass');
+    expect(sanitized.fontFamily).toBe('inter');
     expect(sanitized.fontOverride).toBe(false);
     expect(sanitized.accentColor).toBe(defaults.accentColor);
     expect(sanitized.glassOpacity).toBe(95);

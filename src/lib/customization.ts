@@ -398,9 +398,9 @@ export function detectSystemReducedMotion(): boolean {
 }
 
 /** The look a new visitor gets. */
-export const DEFAULT_THEME_ID: VisualThemeId = 'risograph';
-/** What it was before; people still on it are moved to the new default once (see ThemeContext). */
-export const PREVIOUS_DEFAULT_THEME_ID: VisualThemeId = 'frutiger-aero';
+export const DEFAULT_THEME_ID: VisualThemeId = 'liquid-glass';
+/** Earlier defaults; people still on one of them are moved to the new default once (see ThemeContext). */
+export const PREVIOUS_DEFAULT_THEME_IDS: VisualThemeId[] = ['frutiger-aero', 'risograph'];
 
 export function getDefaultCustomization(): CustomizationSettings {
   const defaultTheme = VISUAL_THEMES.find((theme) => theme.id === DEFAULT_THEME_ID) ?? VISUAL_THEMES[0];

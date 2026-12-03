@@ -11,13 +11,13 @@ import {
 import type { ThemeMode } from '../types/vocab';
 
 const THEME_LOOK_RESET_KEY = 'osmo_theme_look_reset_v1';
-const DEFAULT_THEME_MOVE_KEY = 'osmo_default_theme_v2';
+const DEFAULT_THEME_MOVE_KEY = 'osmo_default_theme_v3';
 import {
   applyCustomizationToDom,
   clampNumber,
   detectSystemReducedMotion,
   getDefaultCustomization,
-  PREVIOUS_DEFAULT_THEME_ID,
+  PREVIOUS_DEFAULT_THEME_IDS,
   getThemeDefaultFont,
   getThemeMeta,
   loadBackgroundImageFromIdb,
@@ -78,7 +78,7 @@ export function ThemeProvider({ children }: { children: ReactNode }) {
     try {
       if (typeof localStorage !== 'undefined' && !localStorage.getItem(DEFAULT_THEME_MOVE_KEY)) {
         localStorage.setItem(DEFAULT_THEME_MOVE_KEY, '1');
-        if (loaded.visualTheme === PREVIOUS_DEFAULT_THEME_ID && loaded.backgroundPreset !== 'custom-upload') {
+        if (PREVIOUS_DEFAULT_THEME_IDS.includes(loaded.visualTheme) && loaded.backgroundPreset !== 'custom-upload') {
           const defaults = getDefaultCustomization();
           loaded = {
             ...defaults,
