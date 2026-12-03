@@ -1,3 +1,4 @@
+import { loc } from './locale';
 import type {
   CefrLevel,
   FrenchLevel,
@@ -78,5 +79,6 @@ export const LEAGUE_LABELS: Record<LeagueTier, { en: string; tr: string }> = {
 };
 
 export function t(lang: UiLanguage, en: string, tr: string): string {
-  return lang === 'tr' ? tr : en;
+  // Turkish is written in the code; other languages come from a word list (see locale.ts)
+  return lang === 'tr' ? tr : loc(en);
 }

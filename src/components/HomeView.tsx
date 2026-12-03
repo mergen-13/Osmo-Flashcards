@@ -1,3 +1,4 @@
+import { loc } from '../lib/locale';
 import { useMemo, useState, type CSSProperties, type ReactNode } from 'react';
 import { motion, useDragControls } from 'motion/react';
 import {
@@ -532,7 +533,7 @@ export function HomeView({
         <img src={iconUrl(COURSE_ICON[current.id])} alt="" className="h-14 w-14 shrink-0 sm:h-20 sm:w-20" />
         <div className="min-w-0 flex-1">
           <p className="flex items-center gap-2 truncate text-xl font-black text-slate-900 sm:text-3xl dark:text-slate-100">
-            {current.title[uiLang]}
+            {loc(current.title[uiLang])}
             {goalDoneToday && <Check className="h-6 w-6 shrink-0 text-emerald-500" strokeWidth={3} aria-hidden="true" />}
           </p>
           <div className="mt-2 flex items-center gap-3">
@@ -614,7 +615,7 @@ export function HomeView({
                   className="inline-flex items-center gap-1.5 rounded-full border border-slate-200 bg-white/70 py-1 pl-1 pr-3 text-xs font-bold text-slate-700 hover:border-[var(--va-accent)] dark:border-slate-700 dark:bg-slate-900/60 dark:text-slate-200 cursor-pointer"
                 >
                   <img src={iconUrl(COURSE_ICON[c.id])} alt="" className="h-6 w-6" />
-                  {c.title[uiLang]}
+                  {loc(c.title[uiLang])}
                 </button>
               ))}
             </div>
@@ -637,7 +638,7 @@ export function HomeView({
                 </button>
               );
             }
-            const title = item.kind === 'course' ? item.course.title[uiLang] : item.deck.title;
+            const title = item.kind === 'course' ? loc(item.course.title[uiLang]) : item.deck.title;
             const icon = item.kind === 'course' ? iconUrl(COURSE_ICON[item.course.id]) : deckIconUrl(item.deck.id);
             const sub =
               item.kind === 'course'
@@ -719,7 +720,7 @@ export function HomeView({
             </div>
             <ul className="grid grid-cols-3 gap-2">
               {[
-                ...unpinnedCourses.map((c) => ({ key: pinKey('course', c.id), title: c.title[uiLang], icon: iconUrl(COURSE_ICON[c.id]) })),
+                ...unpinnedCourses.map((c) => ({ key: pinKey('course', c.id), title: loc(c.title[uiLang]), icon: iconUrl(COURSE_ICON[c.id]) })),
                 ...unpinnedDecks.map((d) => ({ key: pinKey('deck', d.id), title: d.title, icon: deckIconUrl(d.id) })),
               ].map((opt) => (
                 <li key={opt.key}>

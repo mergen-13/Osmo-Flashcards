@@ -1,3 +1,4 @@
+import { loc } from '../lib/locale';
 import { Award, CheckCircle2, Flame, Target, TrendingUp } from 'lucide-react';
 import type {
   AchievementDef,
@@ -116,7 +117,7 @@ export function ProgressView({
             <div className="va-accent-bg h-full" style={{ width: `${levelPct}%` }} />
           </div>
           <div className="mt-1.5 text-xs text-slate-500 dark:text-slate-400 tabular-nums">
-            {LEAGUE_LABELS[profile.league_tier][uiLang]} · {nextThreshold - profile.xp_total} XP{' '}
+            {loc(LEAGUE_LABELS[profile.league_tier][uiLang])} · {nextThreshold - profile.xp_total} XP{' '}
             {t(uiLang, 'to next level', 'sonraki seviyeye')}
           </div>
         </div>
@@ -202,7 +203,7 @@ export function ProgressView({
                       : 'va-subcard text-slate-700 dark:text-slate-200'
                   }`}
                 >
-                  {opt[uiLang]}
+                  {loc(opt[uiLang])}
                 </button>
               );
             })}

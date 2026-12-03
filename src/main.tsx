@@ -31,11 +31,16 @@ import App from './App.tsx';
 import { ThemeProvider } from './context/ThemeContext.tsx';
 import './index.css';
 import { registerServiceWorker } from './lib/pwa';
+import { applyLocale, initialLocale } from './lib/locale';
 
 registerServiceWorker();
 
-createRoot(document.getElementById('root')!).render(
-  <ThemeProvider>
-    <App />
-  </ThemeProvider>,
-);
+// The app's own language is ready before the first screen is drawn: a saved choice,
+// or the phone's language for a first-time visitor.
+void applyLocale(initialLocale()).finally(() => {
+  createRoot(document.getElementById('root')!).render(
+    <ThemeProvider>
+      <App />
+    </ThemeProvider>,
+  );
+});

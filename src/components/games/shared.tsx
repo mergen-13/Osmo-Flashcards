@@ -1,3 +1,4 @@
+import { loc } from '../../lib/locale';
 import { playSfx } from '../../lib/sfx';
 import { useCallback, useEffect, useRef, useState } from 'react';
 import { Link2, PartyPopper, Play, Puzzle, RotateCcw, Shield, Trophy, Zap } from 'lucide-react';
@@ -97,7 +98,7 @@ export function StartScreen({
       >
         <Icon className="h-10 w-10" strokeWidth={2.4} aria-hidden="true" />
       </span>
-      <h2 className="mt-4 text-3xl font-black text-slate-900 dark:text-slate-100">{meta.name[uiLang]}</h2>
+      <h2 className="mt-4 text-3xl font-black text-slate-900 dark:text-slate-100">{loc(meta.name[uiLang])}</h2>
       <p className="mx-auto mt-2 max-w-xs text-sm font-semibold text-slate-500">{rule}</p>
       {best !== null && (
         <p className="mt-3 inline-flex items-center gap-1.5 text-sm font-extrabold text-amber-500">

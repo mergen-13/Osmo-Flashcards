@@ -1,3 +1,4 @@
+import { baseLang, getLocale } from './lib/locale';
 import { lazy, startTransition, Suspense, useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import type { Session } from '@supabase/supabase-js';
 import { Flame, Gamepad2, Heart, House, Layers, Moon, Plus, Settings, Sun, Trophy, Users } from 'lucide-react';
@@ -190,7 +191,8 @@ export default function App() {
   const syncReady = useRef(false);
 
   const activeProfile: UserProfile = workspace.profiles[workspace.activeUserId];
-  const uiLang: UiLanguage = activeProfile.ui_language;
+  // Menus follow the app language (see lib/locale.ts); 'en' also covers the word-list languages
+  const uiLang: UiLanguage = baseLang(getLocale());
   const theme: ThemeMode = colorMode;
 
   const navigateTab = useCallback((next: AppTab) => {

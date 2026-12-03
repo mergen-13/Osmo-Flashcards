@@ -1,3 +1,4 @@
+import { loc } from '../lib/locale';
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import { ArrowLeft, Check, Heart, Timer, X } from 'lucide-react';
 import type { StudyCard, UiLanguage, VocabularyDeck } from '../types/vocab';
@@ -56,7 +57,7 @@ export function GamesView({ uiLang, deck, kind, cards, onSwitch, onExit }: Games
         </button>
         <div className="min-w-0 flex-1">
           <p className="truncate text-xs font-semibold text-slate-500">{deck.title}</p>
-          <h1 className="truncate text-lg font-extrabold text-slate-900 sm:text-xl dark:text-slate-100">{meta.name[uiLang]}</h1>
+          <h1 className="truncate text-lg font-extrabold text-slate-900 sm:text-xl dark:text-slate-100">{loc(meta.name[uiLang])}</h1>
         </div>
         <div className="flex shrink-0 gap-0.5 sm:gap-1.5">
           {(Object.keys(GAME_META) as GameKind[]).map((k) => {
@@ -68,8 +69,8 @@ export function GamesView({ uiLang, deck, kind, cards, onSwitch, onExit }: Games
                 type="button"
                 onClick={() => onSwitch(k)}
                 aria-pressed={on}
-                aria-label={GAME_META[k].name[uiLang]}
-                title={GAME_META[k].name[uiLang]}
+                aria-label={loc(GAME_META[k].name[uiLang])}
+                title={loc(GAME_META[k].name[uiLang])}
                 className="flex h-8 w-8 items-center justify-center rounded-full cursor-pointer transition-transform active:scale-90 sm:h-10 sm:w-10"
                 style={on ? { backgroundColor: GAME_META[k].color, color: '#fff' } : { color: GAME_META[k].color }}
               >

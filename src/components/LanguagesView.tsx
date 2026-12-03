@@ -1,3 +1,4 @@
+import { loc } from '../lib/locale';
 import { useEffect, useMemo, useState } from 'react';
 import {
   ArrowRightLeft,
@@ -1072,7 +1073,7 @@ export function LanguagesView({
                       </div>
 
                       <p className="mt-1 text-xs font-medium text-slate-700 dark:text-slate-300">
-                        {LEVEL_DESCRIPTIONS[stat.level][uiLang].split('·')[1]?.trim()}
+                        {loc(LEVEL_DESCRIPTIONS[stat.level][uiLang]).split('·')[1]?.trim()}
                       </p>
 
                       <div className="mt-3 text-xs text-slate-500 dark:text-slate-400 tabular-nums">

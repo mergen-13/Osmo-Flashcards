@@ -1,3 +1,4 @@
+import { loc } from '../lib/locale';
 import { useState } from 'react';
 import { Check, Copy, Link2, Play, Swords, Trophy, UserCheck, UserPlus, X } from 'lucide-react';
 import type {
@@ -321,7 +322,7 @@ export function SocialView({
                       <div className="text-xs text-slate-500 dark:text-slate-400">
                         {t(uiLang, 'Level', 'Seviye')} {row.current_level}
                         <span className="mx-1.5" aria-hidden="true">·</span>
-                        {LEAGUE_LABELS[row.league_tier][uiLang]}
+                        {loc(LEAGUE_LABELS[row.league_tier][uiLang])}
                       </div>
                     </div>
                   </div>

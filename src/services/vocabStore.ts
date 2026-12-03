@@ -1,3 +1,4 @@
+import { baseLang, initialLocale } from '../lib/locale';
 import {
   type AchievementDef,
   type CefrLevel,
@@ -211,7 +212,7 @@ function createInitialLocalState(): LocalWorkspaceState {
     username: 'owner',
     display_name: 'Learner',
     role: 'owner',
-    ui_language: 'en',
+    ui_language: baseLang(initialLocale()),
     preferred_direction: 'es-en',
     preferred_level: 'A1',
     daily_goal: 20,

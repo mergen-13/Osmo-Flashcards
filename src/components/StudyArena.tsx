@@ -1,3 +1,4 @@
+import { loc } from '../lib/locale';
 import { playSfx } from '../lib/sfx';
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import { createPortal } from 'react-dom';
@@ -814,7 +815,7 @@ export function StudyArena({
               options={hudDirections.map<HudDropdownOption<StudyDirection>>((dir) => ({
                 value: dir,
                 label: DIRECTION_LABELS[dir].short,
-                subtitle: DIRECTION_LABELS[dir][uiLang],
+                subtitle: loc(DIRECTION_LABELS[dir][uiLang]),
               }))}
               onSelect={(dir) => onChangeDirection(dir)}
               minMenuWidthClass="min-w-[196px]"
@@ -894,7 +895,7 @@ export function StudyArena({
                 {activeDeck.title}
               </span>
               <span className="mx-2" aria-hidden="true">·</span>
-              <span>{DIRECTION_LABELS[activeDeck.direction][uiLang]}</span>
+              <span>{loc(DIRECTION_LABELS[activeDeck.direction][uiLang])}</span>
               {activeChallengeId && (
                 <>
                   <span className="mx-2" aria-hidden="true">·</span>
@@ -1102,7 +1103,7 @@ export function StudyArena({
                 {currentState && !isCurrentRetry && (
                   <>
                     <span aria-hidden="true">·</span>
-                    <span>{STAGE_LABELS[masteryStage(currentState, cardTypable(currentCard))][uiLang]}</span>
+                    <span>{loc(STAGE_LABELS[masteryStage(currentState, cardTypable(currentCard))][uiLang])}</span>
                   </>
                 )}
               </div>

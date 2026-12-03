@@ -1,3 +1,4 @@
+import { loc } from '../lib/locale';
 import { useMemo, useState } from 'react';
 import { ChevronDown, Layers, Play, Trophy } from 'lucide-react';
 import type { RawVocabEntry, SrsStateRecord, UiLanguage, VocabularyDeck } from '../types/vocab';
@@ -69,11 +70,11 @@ export function GamesHub({ uiLang, entries, decks, srsMap, onPlay }: GamesHubPro
     const out: Source[] = COURSES.map((c) => ({
       id: `course-${c.id}`,
       bestId: c.deckId ?? `course-${c.id}`,
-      label: c.title[uiLang],
+      label: loc(c.title[uiLang]),
       glyph: c.glyph,
       bg: c.bg,
       ink: c.ink,
-      build: () => courseDeck(c, entries, decks, srsMap, c.title[uiLang]),
+      build: () => courseDeck(c, entries, decks, srsMap, loc(c.title[uiLang])),
     }));
     for (const d of decks) {
       if (d.is_official) continue;
@@ -189,7 +190,7 @@ export function GamesHub({ uiLang, entries, decks, srsMap, onPlay }: GamesHubPro
               </span>
               <span className="flex w-full flex-1 flex-col gap-1 p-4">
                 <span className="flex items-center justify-between gap-2">
-                  <span className="text-xl font-black text-slate-900 dark:text-slate-100">{meta.name[uiLang]}</span>
+                  <span className="text-xl font-black text-slate-900 dark:text-slate-100">{loc(meta.name[uiLang])}</span>
                   <span
                     className="flex h-9 w-9 items-center justify-center rounded-full text-white transition-transform group-hover:scale-110"
                     style={{ backgroundColor: meta.color }}
@@ -198,7 +199,7 @@ export function GamesHub({ uiLang, entries, decks, srsMap, onPlay }: GamesHubPro
                     <Play className="h-4 w-4" fill="currentColor" />
                   </span>
                 </span>
-                <span className="text-sm font-semibold text-slate-500">{RULES[kind][uiLang]}</span>
+                <span className="text-sm font-semibold text-slate-500">{loc(RULES[kind][uiLang])}</span>
                 {best !== null && (
                   <span className="mt-1 inline-flex items-center gap-1 text-xs font-extrabold text-amber-500">
                     <Trophy className="h-3.5 w-3.5" aria-hidden="true" />

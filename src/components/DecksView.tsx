@@ -1,3 +1,4 @@
+import { loc } from '../lib/locale';
 import { lazy, Suspense, useEffect, useMemo, useRef, useState } from 'react';
 import {
   Search,
@@ -457,7 +458,7 @@ export function DecksView({
                   >
                     {DIRECTIONS.map((d) => (
                       <option key={d} value={d}>
-                        {DIRECTION_LABELS[d][uiLang]}
+                        {loc(DIRECTION_LABELS[d][uiLang])}
                       </option>
                     ))}
                   </select>
@@ -792,7 +793,7 @@ export function DecksView({
             }`}
           >
             {g.icon && <img src={iconUrl(g.icon)} alt="" className="h-4 w-4" />}
-            {g.label[uiLang]}
+            {loc(g.label[uiLang])}
           </button>
         ))}
       </div>
@@ -806,7 +807,7 @@ export function DecksView({
             return (
               <article key={c.id} className="va-card flex items-center gap-3 p-4">
                 <img src={iconUrl(COURSE_ICON[c.id])} alt="" className="h-10 w-10 shrink-0" />
-                <span className="min-w-0 flex-1 truncate text-base font-extrabold text-slate-900 dark:text-slate-100">{c.title[uiLang]}</span>
+                <span className="min-w-0 flex-1 truncate text-base font-extrabold text-slate-900 dark:text-slate-100">{loc(c.title[uiLang])}</span>
                 <PinButton uiLang={uiLang} pinned={pinned} onClick={() => togglePin(key)} />
                 <button
                   type="button"
@@ -891,7 +892,7 @@ export function DecksView({
           return (
             <DeckSection
               key={g.id}
-              title={`${g.label[uiLang]} ${t(uiLang, 'decks', 'desteleri')}`}
+              title={`${loc(g.label[uiLang])} ${t(uiLang, 'decks', 'desteleri')}`}
               icon={g.icon ? iconUrl(g.icon) : undefined}
             >
               {list.map((deck) => renderDeck(deck))}
@@ -911,7 +912,7 @@ export function DecksView({
             <div className="flex flex-wrap items-center gap-x-2 gap-y-1 text-xs text-slate-500 dark:text-slate-400">
               {!deck.is_official && (
                 <>
-                  <span>{DIRECTION_LABELS[deck.direction][uiLang]}</span>
+                  <span>{loc(DIRECTION_LABELS[deck.direction][uiLang])}</span>
                   <span aria-hidden="true">·</span>
                 </>
               )}
@@ -1031,7 +1032,7 @@ export function DecksView({
 
           {playDeckId === deck.id && (
             <div className="va-inset mt-3 grid grid-cols-2 gap-1 p-2">
-              {(Object.keys(GAME_META) as GameKind[]).map((id) => ({ id, icon: GAME_META[id].icon, label: GAME_META[id].name[uiLang], color: GAME_META[id].color, hint: GAME_HINTS[id][uiLang] }))
+              {(Object.keys(GAME_META) as GameKind[]).map((id) => ({ id, icon: GAME_META[id].icon, label: loc(GAME_META[id].name[uiLang]), color: GAME_META[id].color, hint: loc(GAME_HINTS[id][uiLang]) }))
 .map((g) => (
                 <button
                   key={g.id}

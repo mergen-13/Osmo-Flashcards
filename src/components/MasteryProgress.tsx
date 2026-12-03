@@ -1,3 +1,4 @@
+import { loc } from '../lib/locale';
 import { useMemo, useState } from 'react';
 import { ChevronDown, Lock } from 'lucide-react';
 import type { SrsStateRecord, StudyCard, StudyDirection, UiLanguage } from '../types/vocab';
@@ -49,7 +50,7 @@ export function MasteryProgress({ uiLang, cards, direction, srsMap }: MasteryPro
         {(Object.keys(STAGE_COLORS) as Array<keyof typeof STAGE_COLORS>).map((k) => (
           <span key={k} className="inline-flex items-center gap-1.5">
             <span className={`h-2.5 w-2.5 rounded-full ${STAGE_COLORS[k]}`} aria-hidden="true" />
-            {STAGE_LABELS[k][uiLang]}
+            {loc(STAGE_LABELS[k][uiLang])}
           </span>
         ))}
       </div>

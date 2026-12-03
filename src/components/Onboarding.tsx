@@ -1,3 +1,5 @@
+import { getLocale, LOCALES, switchLocale } from '../lib/locale';
+import { loc } from '../lib/locale';
 import { useMemo, useState } from 'react';
 import { motion, AnimatePresence } from 'motion/react';
 import { ArrowLeft, Check, X } from 'lucide-react';
@@ -179,9 +181,9 @@ export function Onboarding({ uiLang, entries, loadingCourses, onChangeUiLang, on
                 </h1>
                 <p className="mt-2 text-slate-500">{t(uiLang, 'Ready-made flashcards. No account needed.', 'Hazır kartlar. Hesap gerekmiyor.')}</p>
                 <div className="va-inset mt-8 inline-flex p-1">
-                  {(['en', 'tr'] as const).map((l) => (
-                    <button key={l} type="button" onClick={() => onChangeUiLang(l)} aria-pressed={uiLang === l} className={`px-4 py-1.5 text-sm font-bold va-radius-xs cursor-pointer ${uiLang === l ? 'va-accent-bg' : 'text-slate-600 dark:text-slate-300'}`}>
-                      {l === 'en' ? 'English' : 'Türkçe'}
+                  {LOCALES.map((l) => (
+                    <button key={l.id} type="button" onClick={() => switchLocale(l.id)} aria-pressed={getLocale() === l.id} className={`px-3 py-1.5 text-sm font-bold va-radius-xs cursor-pointer ${getLocale() === l.id ? 'va-accent-bg' : 'text-slate-600 dark:text-slate-300'}`}>
+                      {l.name}
                     </button>
                   ))}
                 </div>
@@ -210,7 +212,7 @@ export function Onboarding({ uiLang, entries, loadingCourses, onChangeUiLang, on
                       <span className="flex h-16 w-16 items-center justify-center rounded-2xl text-3xl" style={{ backgroundColor: c.bg, color: c.ink, fontFamily: COURSE_GLYPH_FONT, fontWeight: 900 }} aria-hidden="true">
                         {c.glyph}
                       </span>
-                      <span className="text-base font-extrabold text-slate-900 dark:text-slate-100">{c.title[uiLang]}</span>
+                      <span className="text-base font-extrabold text-slate-900 dark:text-slate-100">{loc(c.title[uiLang])}</span>
                     </button>
                   ))}
                 </div>
