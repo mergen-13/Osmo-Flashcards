@@ -29,9 +29,13 @@ interface FeaturedLibraryProps {
   onStartDeck?: (deck: VocabularyDeck) => void;
   /** Only show decks for one study direction (Decks page filter) */
   filterDir?: StudyDirection | 'ALL';
+  /** Only show decks whose name or description contains this (Decks page search) */
+  query?: string;
 }
 
-export function FeaturedLibrary({ uiLang, decks, onImportCommunityDeck, onStartDeck, filterDir = 'ALL' }: FeaturedLibraryProps) {
+const fold = (s: string) => s.normalize('NFD').replace(/\p{M}/gu, '').toLowerCase();
+
+export function FeaturedLibrary({ uiLang, decks, onImportCommunityDeck, onStartDeck, filterDir = 'ALL', query = '' }: FeaturedLibraryProps) {
   const [featured, setFeatured] = useState<FeaturedDeckMeta[] | null>(null);
   const [busyId, setBusyId] = useState<string | null>(null);
   const [error, setError] = useState<string | null>(null);
@@ -80,9 +84,14 @@ export function FeaturedLibrary({ uiLang, decks, onImportCommunityDeck, onStartD
 
   if (featured === null) return null;
   // Once you add a deck it lives in your Decks, so the Library only shows what you haven't added
+  const q = fold(query.trim());
   const list = featured.filter(
-    (f) => (filterDir === 'ALL' || f.direction === filterDir) && !decks.some((d) => d.id === `community-${f.id}`),
+    (f) =>
+      (filterDir === 'ALL' || f.direction === filterDir) &&
+      !decks.some((d) => d.id === `community-${f.id}`) &&
+      (!q || fold(`${f.title} ${f.description ?? ''} ${f.category ?? ''}`).includes(q)),
   );
+  if (list.length === 0 && q) return null;
   if (list.length === 0) {
     return (
       <p className="text-sm text-slate-500">

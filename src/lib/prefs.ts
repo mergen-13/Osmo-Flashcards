@@ -9,10 +9,12 @@ export interface Prefs {
   courseArt: 'posters' | 'letters' | 'plain';
   /** Sidebar icons: tinted to the theme's accent, or each a different colour. */
   navIcons: 'theme' | 'colour';
+  /** Short sounds for right and wrong answers. */
+  sounds: boolean;
 }
 
 const KEY = 'osmo_prefs_v1';
-const DEFAULTS: Prefs = { courseArt: 'posters', navIcons: 'theme' };
+const DEFAULTS: Prefs = { courseArt: 'posters', navIcons: 'theme', sounds: true };
 
 function read(): Prefs {
   try {
@@ -24,6 +26,7 @@ function read(): Prefs {
         ? (parsed.courseArt as Prefs['courseArt'])
         : DEFAULTS.courseArt,
       navIcons: parsed.navIcons === 'colour' ? 'colour' : 'theme',
+      sounds: parsed.sounds !== false,
     };
   } catch {
     return DEFAULTS;
@@ -32,6 +35,11 @@ function read(): Prefs {
 
 let current: Prefs = typeof window === 'undefined' ? DEFAULTS : read();
 const listeners = new Set<() => void>();
+
+/** For code outside React (sound effects). */
+export function getPrefs(): Prefs {
+  return current;
+}
 
 export function setPref<K extends keyof Prefs>(key: K, value: Prefs[K]) {
   current = { ...current, [key]: value };

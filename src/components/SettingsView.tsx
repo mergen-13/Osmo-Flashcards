@@ -1,3 +1,4 @@
+import { playSfx } from '../lib/sfx';
 import { isNativeApp } from '../lib/native';
 import { useRef, useState } from 'react';
 import {
@@ -1173,6 +1174,42 @@ export function SettingsView({
                 <span
                   className={`inline-block h-5 w-5 transform rounded-full bg-white shadow transition-transform ${
                     settings.animationsEnabled ? 'translate-x-6' : 'translate-x-1'
+                  }`}
+                />
+              </button>
+            </div>
+          </div>
+
+          <div className="border-t border-slate-200/60 pt-5 dark:border-slate-700/60">
+            <div className="flex items-center justify-between gap-4">
+              <div>
+                <div className="text-sm font-bold">{t(uiLang, 'Sound effects', 'Ses efektleri')}</div>
+                <p className="mt-0.5 text-xs text-slate-600 dark:text-slate-300">
+                  {t(
+                    uiLang,
+                    'A short sound for right and wrong answers and when you finish.',
+                    'Doğru ve yanlış cevaplarda ve bitirdiğinde kısa bir ses.',
+                  )}
+                </p>
+              </div>
+              <button
+                type="button"
+                role="switch"
+                aria-checked={prefs.sounds}
+                aria-label={t(uiLang, 'Toggle sound effects', 'Ses efektlerini aç/kapat')}
+                onClick={() => {
+                  setPref('sounds', !prefs.sounds);
+                  if (!prefs.sounds) window.setTimeout(() => playSfx('good'), 0);
+                }}
+                className={`relative inline-flex h-7 w-12 shrink-0 items-center rounded-full border transition-colors cursor-pointer ${
+                  prefs.sounds
+                    ? 'va-btn-primary border-transparent'
+                    : 'border-slate-300 bg-slate-200 dark:border-slate-600 dark:bg-slate-700'
+                }`}
+              >
+                <span
+                  className={`inline-block h-5 w-5 transform rounded-full bg-white shadow transition-transform ${
+                    prefs.sounds ? 'translate-x-6' : 'translate-x-1'
                   }`}
                 />
               </button>

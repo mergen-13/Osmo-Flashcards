@@ -1,3 +1,4 @@
+import { playSfx } from '../lib/sfx';
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import { createPortal } from 'react-dom';
 import { useImage } from '../lib/imageStore';
@@ -392,6 +393,7 @@ export function StudyArena({
         setAnswerResult(res);
         setSessionXp((prev) => prev + res.xpAwarded);
         logAnswer(currentCard, res, 'choice', currentState);
+        playSfx(res.isCorrect ? 'good' : 'bad');
 
         if (!isCurrentRetry) {
           setUniqueAttempted((prev) => new Set(prev).add(currentCard.senseId));
@@ -467,6 +469,7 @@ export function StudyArena({
         setAnswerResult(res);
         setSessionXp((prev) => prev + res.xpAwarded);
         logAnswer(currentCard, res, 'typed', currentState);
+        playSfx(res.isCorrect ? 'good' : 'bad');
         typedInputRef.current?.blur();
         if (!isCurrentRetry) {
           setUniqueAttempted((prev) => new Set(prev).add(currentCard.senseId));
@@ -536,6 +539,7 @@ export function StudyArena({
 
     if (nextQueue.length === 0) {
       setSessionFinished(true);
+      playSfx('done');
       onCompleteSession({
         totalUnique: Math.max(1, uniqueAttempted.size),
         firstAttemptCorrect,

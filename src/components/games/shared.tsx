@@ -1,4 +1,5 @@
-import { useCallback, useRef, useState } from 'react';
+import { playSfx } from '../../lib/sfx';
+import { useCallback, useEffect, useRef, useState } from 'react';
 import { Link2, PartyPopper, Play, Puzzle, RotateCcw, Shield, Trophy, Zap } from 'lucide-react';
 import type { StudyCard, UiLanguage } from '../../types/vocab';
 import { t } from '../../lib/i18n';
@@ -135,6 +136,9 @@ export function EndScreen({
   missed: StudyCard[];
   onAgain: () => void;
 }) {
+  useEffect(() => {
+    playSfx('done');
+  }, []);
   return (
     <div className="va-card p-8 text-center">
       <Trophy className={`mx-auto h-14 w-14 ${isBest ? 'osmo-pop text-amber-400' : 'text-slate-300'}`} aria-hidden="true" />
@@ -196,6 +200,7 @@ export function useFloaters() {
   const next = useRef(1);
   const add = useCallback((text: string, x: number, y: number, good: boolean) => {
     const id = next.current++;
+    playSfx(good ? 'good' : 'bad');
     setItems((prev) => [...prev, { id, text, x, y, good }]);
     window.setTimeout(() => setItems((prev) => prev.filter((f) => f.id !== id)), 800);
   }, []);

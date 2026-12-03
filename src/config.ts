@@ -4,5 +4,5 @@
  */
 export const APP_NAME = 'Zekimo';
 
-/** Where the "Support Zekimo" button sends people. Leave empty to show the button as "coming soon". */
-export const DONATE_URL = (import.meta.env.VITE_DONATE_URL as string | undefined)?.trim() ?? '';
+/** Where the "Support Zekimo" button sends people. Set VITE_DONATE_URL to use another page. */
+export const DONATE_URL = (import.meta.env.VITE_DONATE_URL as string | undefined)?.trim() || 'https://buymeacoffee.com/zekimo';

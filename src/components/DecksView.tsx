@@ -1,5 +1,6 @@
 import { lazy, Suspense, useEffect, useMemo, useRef, useState } from 'react';
 import {
+  Search,
   Check,
   Copy,
   Download,
@@ -43,6 +44,9 @@ import { GAME_META, type GameKind } from './games/shared';
 import { cloudEnabled, fetchCommunityDecks, reportDeck, type CommunityDeck } from '../lib/cloud';
 import type { CustomCardInput } from '../lib/customCards';
 import { COURSES } from './HomeView';
+import { FeaturedLibrary } from './FeaturedLibrary';
+
+const foldText = (s: string) => s.normalize('NFD').replace(/\p{M}/gu, '').toLowerCase();
 import { COURSE_ICON, iconUrl, pinKey, togglePin, usePins } from '../lib/pins';
 import { AiDeckMaker } from './AiDeckMaker';
 import { ImportPanel } from './ImportPanel';
@@ -247,11 +251,24 @@ export function DecksView({
     window.scrollTo({ top: 0, behavior: 'smooth' });
   }, [builderRequest]);
 
+  // Search across everything on this page: your decks, the built-in decks, courses and the Library
+  const [deckQuery, setDeckQuery] = useState('');
+  const q = foldText(deckQuery.trim());
   const filteredDecks = useMemo(() => {
-    if (filterLang === 'all') return decks;
-    if (filterLang === 'mine') return decks.filter((d) => !d.is_official);
-    return decks.filter((d) => deckGroupOf(d) === filterLang);
-  }, [decks, filterLang]);
+    const byLang =
+      filterLang === 'all'
+        ? decks
+        : filterLang === 'mine'
+          ? decks.filter((d) => !d.is_official)
+          : decks.filter((d) => deckGroupOf(d) === filterLang);
+    return q ? byLang.filter((d) => foldText(`${d.title} ${d.description ?? ''}`).includes(q)) : byLang;
+  }, [decks, filterLang, q]);
+  const shownCourses = COURSES.filter(
+    (c) =>
+      filterLang !== 'mine' &&
+      (filterLang === 'all' || c.id === filterLang || (filterLang === 'kanji' && c.id === 'radicals')) &&
+      (!q || foldText(`${c.title.en} ${c.title.tr}`).includes(q)),
+  );
 
   // Only show the language buttons that have something in them
   const groupsPresent = useMemo(() => {
@@ -747,6 +764,19 @@ export function DecksView({
         </form>
       )}
 
+      {/* Search every deck */}
+      <label className="va-card flex items-center gap-2 px-3 py-2">
+        <Search className="h-4 w-4 shrink-0 text-slate-400" aria-hidden="true" />
+        <input
+          type="search"
+          value={deckQuery}
+          onChange={(e) => setDeckQuery(e.target.value)}
+          placeholder={t(uiLang, 'Search decks: hiragana, anatomy, B1…', 'Deste ara: hiragana, anatomi, B1…')}
+          aria-label={t(uiLang, 'Search decks', 'Destelerde ara')}
+          className="w-full bg-transparent text-sm outline-none placeholder:text-slate-400"
+        />
+      </label>
+
       {/* Language filter */}
       <div className="flex flex-wrap gap-1.5" role="group" aria-label={t(uiLang, 'Show decks for', 'Desteleri göster')}>
         {[{ id: 'all' as const, icon: null, label: { en: 'All', tr: 'Tümü' } }, ...groupsPresent].map((g) => (
@@ -768,9 +798,9 @@ export function DecksView({
       </div>
 
       {/* Courses that come with Zekimo: pin any of them to Home */}
-      {(filterLang === 'all' || COURSES.some((c) => c.id === filterLang)) && filterLang !== 'mine' && (
+      {shownCourses.length > 0 && (
         <DeckSection title={t(uiLang, 'Courses', 'Kurslar')}>
-          {COURSES.filter((c) => filterLang === 'all' || c.id === filterLang || (filterLang === 'kanji' && c.id === 'radicals')).map((c) => {
+          {shownCourses.map((c) => {
             const key = pinKey('course', c.id);
             const pinned = pins.includes(key);
             return (
@@ -839,6 +869,19 @@ export function DecksView({
             }}
           />
         </Suspense>
+      )}
+
+      {q && filterLang === 'all' && (
+        <FeaturedLibrary uiLang={uiLang} decks={decks} onImportCommunityDeck={onImportCommunityDeck} onStartDeck={onStartDeck} query={deckQuery} />
+      )}
+      {q && shownCourses.length === 0 && filteredDecks.length === 0 && (
+        <p className="text-sm text-slate-500">
+          {t(
+            uiLang,
+            'Nothing here matches. Decks made by other learners are in the Community tab.',
+            'Burada eşleşen yok. Başkalarının yaptığı desteler Topluluk sekmesinde.',
+          )}
+        </p>
       )}
 
       {filterLang !== 'mine' &&
