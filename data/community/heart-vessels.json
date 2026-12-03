@@ -1,0 +1,134 @@
+{
+ "cards": [
+  {
+   "front": "Right atrium",
+   "back": "Upper right chamber; receives oxygen-poor blood from the body",
+   "image": "servier/heart-vessels-right-atrium.webp"
+  },
+  {
+   "front": "Right ventricle",
+   "back": "Lower right chamber; pumps blood to the lungs",
+   "image": "servier/heart-vessels-right-ventricle.webp"
+  },
+  {
+   "front": "Left atrium",
+   "back": "Upper left chamber; receives oxygen-rich blood from the lungs",
+   "image": "servier/heart-vessels-left-atrium.webp"
+  },
+  {
+   "front": "Left ventricle",
+   "back": "Thick-walled lower left chamber; pumps blood to the whole body",
+   "image": "servier/heart-vessels-left-ventricle.webp"
+  },
+  {
+   "front": "Aorta",
+   "back": "Largest artery; carries oxygen-rich blood from the left ventricle to the body",
+   "image": "servier/heart-vessels-aorta.webp"
+  },
+  {
+   "front": "Pulmonary trunk",
+   "back": "Artery that carries oxygen-poor blood from the right ventricle to the lungs",
+   "image": "servier/heart-vessels-pulmonary-trunk.webp"
+  },
+  {
+   "front": "Superior vena cava",
+   "back": "Large vein bringing blood from the head and arms back to the right atrium",
+   "image": "servier/heart-vessels-superior-vena-cava.webp"
+  },
+  {
+   "front": "Inferior vena cava",
+   "back": "Large vein bringing blood from the lower body back to the right atrium",
+   "image": "servier/heart-vessels-inferior-vena-cava.webp"
+  },
+  {
+   "front": "Tricuspid valve",
+   "back": "Valve between the right atrium and right ventricle",
+   "image": "servier/heart-vessels-tricuspid-valve.webp"
+  },
+  {
+   "front": "Mitral valve",
+   "back": "Two-flap valve between the left atrium and left ventricle",
+   "image": "servier/heart-vessels-mitral-valve.webp"
+  },
+  {
+   "front": "Interventricular septum",
+   "back": "Muscular wall between the two ventricles",
+   "image": "servier/heart-vessels-interventricular-septum.webp"
+  },
+  {
+   "front": "Chordae tendineae",
+   "back": "Tendon cords that tie the valve flaps to the papillary muscles",
+   "image": "servier/heart-vessels-chordae-tendineae.webp"
+  },
+  {
+   "front": "Sinoatrial (SA) node",
+   "back": "Natural pacemaker in the right atrium that starts each heartbeat",
+   "image": "servier/heart-vessels-sinoatrial-sa-node.webp"
+  },
+  {
+   "front": "Atrioventricular (AV) node",
+   "back": "Delays the beat signal, then passes it to the ventricles",
+   "image": "servier/heart-vessels-atrioventricular-av-node.webp"
+  },
+  {
+   "front": "Bundle of His",
+   "back": "Carries the signal from the AV node into the septum",
+   "image": "servier/heart-vessels-bundle-of-his.webp"
+  },
+  {
+   "front": "Bundle branches",
+   "back": "Left and right branches carrying the signal down the septum",
+   "image": "servier/heart-vessels-bundle-branches.webp"
+  },
+  {
+   "front": "Purkinje fibres",
+   "back": "Fibres that spread the signal through the ventricle walls",
+   "image": "servier/heart-vessels-purkinje-fibres.webp"
+  },
+  {
+   "front": "Pericardium",
+   "back": "Double-walled sac around the heart",
+   "image": "servier/heart-vessels-pericardium.webp"
+  },
+  {
+   "front": "Myocardium",
+   "back": "Thick muscle layer of the heart wall",
+   "image": "servier/heart-vessels-myocardium.webp"
+  },
+  {
+   "front": "Endocardium",
+   "back": "Smooth inner lining of the heart chambers and valves",
+   "image": "servier/heart-vessels-endocardium.webp"
+  },
+  {
+   "front": "Epicardium",
+   "back": "Outer layer of the heart wall (the visceral layer of the serous pericardium)",
+   "image": "servier/heart-vessels-epicardium.webp"
+  },
+  {
+   "front": "Pericardial cavity",
+   "back": "Thin fluid-filled space between the pericardium layers that lets the heart move freely",
+   "image": "servier/heart-vessels-pericardial-cavity.webp"
+  },
+  {
+   "front": "Tunica intima",
+   "back": "Inner layer of a blood vessel, lined with endothelium",
+   "image": "servier/heart-vessels-tunica-intima.webp"
+  },
+  {
+   "front": "Tunica media",
+   "back": "Middle layer of a blood vessel: smooth muscle and elastic fibres",
+   "image": "servier/heart-vessels-tunica-media.webp"
+  },
+  {
+   "front": "Tunica externa (adventitia)",
+   "back": "Outer connective-tissue layer of a blood vessel",
+   "image": "servier/heart-vessels-tunica-externa-adventitia.webp"
+  },
+  {
+   "front": "Venous valve",
+   "back": "Flap inside a vein that stops blood flowing backwards",
+   "image": "servier/heart-vessels-venous-valve.webp"
+  }
+ ]
+}

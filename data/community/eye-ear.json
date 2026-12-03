@@ -1,0 +1,109 @@
+{
+ "cards": [
+  {
+   "front": "Cornea",
+   "back": "Clear dome at the front of the eye that bends incoming light",
+   "image": "servier/eye-ear-cornea.webp"
+  },
+  {
+   "front": "Iris",
+   "back": "Coloured ring of muscle that changes the size of the pupil",
+   "image": "servier/eye-ear-iris.webp"
+  },
+  {
+   "front": "Pupil",
+   "back": "Opening in the middle of the iris that lets light in",
+   "image": "servier/eye-ear-pupil.webp"
+  },
+  {
+   "front": "Lens",
+   "back": "Clear flexible disc that focuses light onto the retina",
+   "image": "servier/eye-ear-lens.webp"
+  },
+  {
+   "front": "Ciliary body",
+   "back": "Ring of muscle that changes the shape of the lens; makes aqueous humour",
+   "image": "servier/eye-ear-ciliary-body.webp"
+  },
+  {
+   "front": "Retina",
+   "back": "Light-sensitive layer at the back of the eye, with rods and cones",
+   "image": "servier/eye-ear-retina.webp"
+  },
+  {
+   "front": "Choroid",
+   "back": "Layer rich in blood vessels between the retina and the sclera",
+   "image": "servier/eye-ear-choroid.webp"
+  },
+  {
+   "front": "Sclera",
+   "back": "Tough white outer coat of the eye",
+   "image": "servier/eye-ear-sclera.webp"
+  },
+  {
+   "front": "Vitreous body",
+   "back": "Clear jelly that fills the eye behind the lens",
+   "image": "servier/eye-ear-vitreous-body.webp"
+  },
+  {
+   "front": "Optic nerve",
+   "back": "Carries visual signals from the retina to the brain",
+   "image": "servier/eye-ear-optic-nerve.webp"
+  },
+  {
+   "front": "Optic tract",
+   "back": "Fibres running from the optic chiasm to the thalamus",
+   "image": "servier/eye-ear-optic-tract.webp"
+  },
+  {
+   "front": "Lateral geniculate nucleus",
+   "back": "Relay in the thalamus that passes visual signals to the visual cortex",
+   "image": "servier/eye-ear-lateral-geniculate-nucleus.webp"
+  },
+  {
+   "front": "Tympanic membrane (eardrum)",
+   "back": "Thin membrane that vibrates when sound reaches it",
+   "image": "servier/eye-ear-tympanic-membrane-eardrum.webp"
+  },
+  {
+   "front": "Malleus (hammer)",
+   "back": "First of the three ear bones, attached to the eardrum",
+   "image": "servier/eye-ear-malleus-hammer.webp"
+  },
+  {
+   "front": "Incus (anvil)",
+   "back": "Middle ear bone between the malleus and the stapes",
+   "image": "servier/eye-ear-incus-anvil.webp"
+  },
+  {
+   "front": "Stapes (stirrup)",
+   "back": "Smallest bone in the body; pushes on the oval window of the inner ear",
+   "image": "servier/eye-ear-stapes-stirrup.webp"
+  },
+  {
+   "front": "Cochlea",
+   "back": "Snail-shaped inner-ear organ that turns vibrations into nerve signals",
+   "image": "servier/eye-ear-cochlea.webp"
+  },
+  {
+   "front": "Cochlear nerve",
+   "back": "Carries hearing signals from the cochlea to the brain",
+   "image": "servier/eye-ear-cochlear-nerve.webp"
+  },
+  {
+   "front": "Semicircular canals",
+   "back": "Three fluid-filled loops in the inner ear that sense head rotation",
+   "image": "servier/eye-ear-semicircular-canals.webp"
+  },
+  {
+   "front": "Auricle (pinna)",
+   "back": "Visible flap of the outer ear that collects sound",
+   "image": "servier/eye-ear-auricle-pinna.webp"
+  },
+  {
+   "front": "Ear canal",
+   "back": "Tube leading from the outer ear to the eardrum",
+   "image": "servier/eye-ear-ear-canal.webp"
+  }
+ ]
+}

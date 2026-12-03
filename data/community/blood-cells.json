@@ -1,0 +1,89 @@
+{
+ "cards": [
+  {
+   "front": "Red blood cell (erythrocyte)",
+   "back": "Disc-shaped cell without a nucleus; carries oxygen with haemoglobin",
+   "image": "servier/blood-cells-red-blood-cell-erythrocyte.webp"
+  },
+  {
+   "front": "Neutrophil",
+   "back": "Most common white blood cell; lobed nucleus; swallows bacteria",
+   "image": "servier/blood-cells-neutrophil.webp"
+  },
+  {
+   "front": "Eosinophil",
+   "back": "White blood cell with red-staining granules; fights parasites, involved in allergy",
+   "image": "servier/blood-cells-eosinophil.webp"
+  },
+  {
+   "front": "Basophil",
+   "back": "Rare white blood cell with dark granules; releases histamine",
+   "image": "servier/blood-cells-basophil.webp"
+  },
+  {
+   "front": "Monocyte",
+   "back": "Large white blood cell with a kidney-shaped nucleus; becomes a macrophage in tissues",
+   "image": "servier/blood-cells-monocyte.webp"
+  },
+  {
+   "front": "Macrophage",
+   "back": "Big tissue cell that swallows microbes, dead cells and debris",
+   "image": "servier/blood-cells-macrophage.webp"
+  },
+  {
+   "front": "Lymphocyte",
+   "back": "Small white blood cell with a large round nucleus (B, T and NK cells)",
+   "image": "servier/blood-cells-lymphocyte.webp"
+  },
+  {
+   "front": "T lymphocyte",
+   "back": "Matures in the thymus; kills infected cells or directs the immune response",
+   "image": "servier/blood-cells-t-lymphocyte.webp"
+  },
+  {
+   "front": "B lymphocyte",
+   "back": "Becomes a plasma cell that makes antibodies",
+   "image": "servier/blood-cells-b-lymphocyte.webp"
+  },
+  {
+   "front": "Natural killer (NK) cell",
+   "back": "Lymphocyte that kills virus-infected and tumour cells without prior contact",
+   "image": "servier/blood-cells-natural-killer-nk-cell.webp"
+  },
+  {
+   "front": "Platelets (thrombocytes)",
+   "back": "Cell fragments that clump together to stop bleeding",
+   "image": "servier/blood-cells-platelets-thrombocytes.webp"
+  },
+  {
+   "front": "Megakaryocyte",
+   "back": "Giant bone-marrow cell that breaks up into platelets",
+   "image": "servier/blood-cells-megakaryocyte.webp"
+  },
+  {
+   "front": "Hematopoietic stem cell",
+   "back": "Bone-marrow stem cell that gives rise to every kind of blood cell",
+   "image": "servier/blood-cells-hematopoietic-stem-cell.webp"
+  },
+  {
+   "front": "Dendritic cell",
+   "back": "Branched immune cell that shows pieces of microbes to T cells",
+   "image": "servier/blood-cells-dendritic-cell.webp"
+  },
+  {
+   "front": "Antibody (immunoglobulin)",
+   "back": "Y-shaped protein that locks onto one specific antigen",
+   "image": "servier/blood-cells-antibody-immunoglobulin.webp"
+  },
+  {
+   "front": "Sickle cell",
+   "back": "Crescent-shaped red blood cell seen in sickle cell disease",
+   "image": "servier/blood-cells-sickle-cell.webp"
+  },
+  {
+   "front": "Fibrin",
+   "back": "Protein threads that form the mesh of a blood clot",
+   "image": "servier/blood-cells-fibrin.webp"
+  }
+ ]
+}

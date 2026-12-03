@@ -1,0 +1,99 @@
+{
+ "cards": [
+  {
+   "front": "Simple squamous epithelium",
+   "back": "One layer of flat cells; lines blood vessels and the air sacs of the lungs",
+   "image": "servier/tissues-skin-simple-squamous-epithelium.webp"
+  },
+  {
+   "front": "Simple cuboidal epithelium",
+   "back": "One layer of cube-shaped cells; lines kidney tubules and small glands",
+   "image": "servier/tissues-skin-simple-cuboidal-epithelium.webp"
+  },
+  {
+   "front": "Simple columnar epithelium",
+   "back": "One layer of tall cells; lines the stomach and intestines",
+   "image": "servier/tissues-skin-simple-columnar-epithelium.webp"
+  },
+  {
+   "front": "Stratified squamous epithelium",
+   "back": "Many layers of cells, flat at the surface; protects skin, mouth and esophagus",
+   "image": "servier/tissues-skin-stratified-squamous-epithelium.webp"
+  },
+  {
+   "front": "Pseudostratified columnar epithelium",
+   "back": "One layer of cells of different heights, often with cilia; lines the airways",
+   "image": "servier/tissues-skin-pseudostratified-columnar-epithelium.webp"
+  },
+  {
+   "front": "Goblet cell",
+   "back": "Cup-shaped cell in the epithelium that makes mucus",
+   "image": "servier/tissues-skin-goblet-cell.webp"
+  },
+  {
+   "front": "Tight junction",
+   "back": "Seal between neighbouring cells that stops leaks between them",
+   "image": "servier/tissues-skin-tight-junction.webp"
+  },
+  {
+   "front": "Gap junction",
+   "back": "Tiny channels that let ions pass straight from one cell to the next",
+   "image": "servier/tissues-skin-gap-junction.webp"
+  },
+  {
+   "front": "Desmosome",
+   "back": "Spot weld that anchors neighbouring cells together",
+   "image": "servier/tissues-skin-desmosome.webp"
+  },
+  {
+   "front": "Fibroblast",
+   "back": "Connective-tissue cell that makes collagen and other fibres",
+   "image": "servier/tissues-skin-fibroblast.webp"
+  },
+  {
+   "front": "Collagen",
+   "back": "Strong rope-like protein of tendons, skin and bone",
+   "image": "servier/tissues-skin-collagen.webp"
+  },
+  {
+   "front": "Epidermis",
+   "back": "Outer layer of the skin, made of layers of keratinocytes",
+   "image": "servier/tissues-skin-epidermis.webp"
+  },
+  {
+   "front": "Dermis",
+   "back": "Layer under the epidermis with blood vessels, nerves, glands and hair follicles",
+   "image": "servier/tissues-skin-dermis.webp"
+  },
+  {
+   "front": "Hypodermis (subcutaneous tissue)",
+   "back": "Fatty layer under the skin that stores energy and keeps heat in",
+   "image": "servier/tissues-skin-hypodermis-subcutaneous-tissue.webp"
+  },
+  {
+   "front": "Keratinocyte",
+   "back": "Main cell of the epidermis; makes keratin",
+   "image": "servier/tissues-skin-keratinocyte.webp"
+  },
+  {
+   "front": "Melanocyte",
+   "back": "Cell at the base of the epidermis that makes the pigment melanin",
+   "image": "servier/tissues-skin-melanocyte.webp"
+  },
+  {
+   "front": "Langerhans cell",
+   "back": "Immune cell in the epidermis that catches invaders",
+   "image": "servier/tissues-skin-langerhans-cell.webp"
+  },
+  {
+   "front": "Hair follicle",
+   "back": "Pocket in the skin from which a hair grows",
+   "image": "servier/tissues-skin-hair-follicle.webp"
+  },
+  {
+   "front": "Sweat gland",
+   "back": "Coiled gland in the dermis that releases sweat to cool the body",
+   "image": "servier/tissues-skin-sweat-gland.webp"
+  }
+ ]
+}

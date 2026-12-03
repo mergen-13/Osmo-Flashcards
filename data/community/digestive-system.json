@@ -1,0 +1,174 @@
+{
+ "cards": [
+  {
+   "front": "Esophagus",
+   "back": "Muscular tube that carries swallowed food from the throat to the stomach",
+   "image": "servier/digestive-system-esophagus.webp"
+  },
+  {
+   "front": "Stomach",
+   "back": "J-shaped sac that churns food with acid and pepsin and starts protein digestion",
+   "image": "servier/digestive-system-stomach.webp"
+  },
+  {
+   "front": "Liver",
+   "back": "Largest internal organ; makes bile, stores glycogen and cleans the blood",
+   "image": "servier/digestive-system-liver.webp"
+  },
+  {
+   "front": "Gallbladder",
+   "back": "Small sac under the liver that stores and concentrates bile",
+   "image": "servier/digestive-system-gallbladder.webp"
+  },
+  {
+   "front": "Pancreas",
+   "back": "Gland behind the stomach; makes digestive enzymes and the hormones insulin and glucagon",
+   "image": "servier/digestive-system-pancreas.webp"
+  },
+  {
+   "front": "Duodenum",
+   "back": "First part of the small intestine; receives bile and pancreatic juice",
+   "image": "servier/digestive-system-duodenum.webp"
+  },
+  {
+   "front": "Small intestine",
+   "back": "Long coiled tube where most digestion and absorption of nutrients happens",
+   "image": "servier/digestive-system-small-intestine.webp"
+  },
+  {
+   "front": "Ileum",
+   "back": "Last part of the small intestine; absorbs vitamin B12 and bile salts",
+   "image": "servier/digestive-system-ileum.webp"
+  },
+  {
+   "front": "Large intestine (colon)",
+   "back": "Absorbs water and salts and turns what is left into faeces",
+   "image": "servier/digestive-system-large-intestine-colon.webp"
+  },
+  {
+   "front": "Caecum",
+   "back": "Pouch at the start of the large intestine, where the ileum joins it",
+   "image": "servier/digestive-system-caecum.webp"
+  },
+  {
+   "front": "Appendix",
+   "back": "Narrow finger-shaped pouch hanging from the caecum",
+   "image": "servier/digestive-system-appendix.webp"
+  },
+  {
+   "front": "Ascending colon",
+   "back": "Part of the colon that runs up the right side of the abdomen",
+   "image": "servier/digestive-system-ascending-colon.webp"
+  },
+  {
+   "front": "Transverse colon",
+   "back": "Part of the colon that crosses the abdomen from right to left",
+   "image": "servier/digestive-system-transverse-colon.webp"
+  },
+  {
+   "front": "Descending colon",
+   "back": "Part of the colon that runs down the left side of the abdomen",
+   "image": "servier/digestive-system-descending-colon.webp"
+  },
+  {
+   "front": "Sigmoid colon",
+   "back": "S-shaped last part of the colon, leading into the rectum",
+   "image": "servier/digestive-system-sigmoid-colon.webp"
+  },
+  {
+   "front": "Rectum",
+   "back": "Straight end of the large intestine that holds faeces until defecation",
+   "image": "servier/digestive-system-rectum.webp"
+  },
+  {
+   "front": "Anus",
+   "back": "Opening at the end of the digestive tract, closed by two sphincter muscles",
+   "image": "servier/digestive-system-anus.webp"
+  },
+  {
+   "front": "Tongue",
+   "back": "Muscle that moves food, helps swallowing and speech, and carries taste buds",
+   "image": "servier/digestive-system-tongue.webp"
+  },
+  {
+   "front": "Palate",
+   "back": "Roof of the mouth; separates the mouth from the nasal cavity",
+   "image": "servier/digestive-system-palate.webp"
+  },
+  {
+   "front": "Uvula",
+   "back": "Small fleshy lobe hanging from the back of the soft palate",
+   "image": "servier/digestive-system-uvula.webp"
+  },
+  {
+   "front": "Palatine tonsil",
+   "back": "Lymphoid tissue on each side of the back of the throat",
+   "image": "servier/digestive-system-palatine-tonsil.webp"
+  },
+  {
+   "front": "Enamel",
+   "back": "Hardest substance in the body; covers the crown of a tooth",
+   "image": "servier/digestive-system-enamel.webp"
+  },
+  {
+   "front": "Dentin",
+   "back": "Yellowish bone-like layer under the enamel; makes up most of the tooth",
+   "image": "servier/digestive-system-dentin.webp"
+  },
+  {
+   "front": "Pulp cavity",
+   "back": "Soft centre of the tooth holding its nerves and blood vessels",
+   "image": "servier/digestive-system-pulp-cavity.webp"
+  },
+  {
+   "front": "Cementum",
+   "back": "Thin bone-like layer covering the root of a tooth",
+   "image": "servier/digestive-system-cementum.webp"
+  },
+  {
+   "front": "Gingiva (gum)",
+   "back": "Soft tissue covering the jaw bone around the teeth",
+   "image": "servier/digestive-system-gingiva-gum.webp"
+  },
+  {
+   "front": "Fundus of the stomach",
+   "back": "Rounded top part of the stomach, above where the esophagus enters",
+   "image": "servier/digestive-system-fundus-of-the-stomach.webp"
+  },
+  {
+   "front": "Pylorus",
+   "back": "Outlet of the stomach; its sphincter controls emptying into the duodenum",
+   "image": "servier/digestive-system-pylorus.webp"
+  },
+  {
+   "front": "Hepatocyte",
+   "back": "Main liver cell; makes bile and proteins and processes nutrients and toxins",
+   "image": "servier/digestive-system-hepatocyte.webp"
+  },
+  {
+   "front": "Kupffer cell",
+   "back": "Macrophage lining the liver sinusoids; removes bacteria and old red blood cells",
+   "image": "servier/digestive-system-kupffer-cell.webp"
+  },
+  {
+   "front": "Intestinal villus",
+   "back": "Finger-like fold of the small-intestine lining that enlarges the surface for absorption",
+   "image": "servier/digestive-system-intestinal-villus.webp"
+  },
+  {
+   "front": "Lacteal",
+   "back": "Lymph vessel in the centre of each villus that takes up fats",
+   "image": "servier/digestive-system-lacteal.webp"
+  },
+  {
+   "front": "Pancreatic islet (islet of Langerhans)",
+   "back": "Cluster of hormone-making cells in the pancreas (insulin, glucagon)",
+   "image": "servier/digestive-system-pancreatic-islet-islet-of-langerhans.webp"
+  },
+  {
+   "front": "Pancreatic duct",
+   "back": "Duct that carries pancreatic juice into the duodenum",
+   "image": "servier/digestive-system-pancreatic-duct.webp"
+  }
+ ]
+}

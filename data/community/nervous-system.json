@@ -1,0 +1,174 @@
+{
+ "cards": [
+  {
+   "front": "Cerebral cortex",
+   "back": "Folded outer layer of grey matter; thinking, perception and voluntary movement",
+   "image": "servier/nervous-system-cerebral-cortex.webp"
+  },
+  {
+   "front": "Corpus callosum",
+   "back": "Thick band of nerve fibres joining the left and right hemispheres",
+   "image": "servier/nervous-system-corpus-callosum.webp"
+  },
+  {
+   "front": "Thalamus",
+   "back": "Relay station that passes sensory signals on to the cortex",
+   "image": "servier/nervous-system-thalamus.webp"
+  },
+  {
+   "front": "Hypothalamus",
+   "back": "Controls body temperature, hunger, thirst and the pituitary gland",
+   "image": "servier/nervous-system-hypothalamus.webp"
+  },
+  {
+   "front": "Pituitary gland (hypophysis)",
+   "back": "\"Master gland\" under the brain; its hormones control other glands",
+   "image": "servier/nervous-system-pituitary-gland-hypophysis.webp"
+  },
+  {
+   "front": "Optic chiasm",
+   "back": "Where the two optic nerves meet and half of their fibres cross over",
+   "image": "servier/nervous-system-optic-chiasm.webp"
+  },
+  {
+   "front": "Cerebellum",
+   "back": "Coordinates movement, balance and posture",
+   "image": "servier/nervous-system-cerebellum.webp"
+  },
+  {
+   "front": "Brainstem",
+   "back": "Midbrain, pons and medulla; controls breathing, heart rate and other vital functions",
+   "image": "servier/nervous-system-brainstem.webp"
+  },
+  {
+   "front": "Spinal cord",
+   "back": "Column of nerve tissue in the spine carrying signals between brain and body",
+   "image": "servier/nervous-system-spinal-cord.webp"
+  },
+  {
+   "front": "Fourth ventricle",
+   "back": "Fluid-filled space between the brainstem and the cerebellum",
+   "image": "servier/nervous-system-fourth-ventricle.webp"
+  },
+  {
+   "front": "Fornix",
+   "back": "Arched bundle of fibres carrying signals out of the hippocampus",
+   "image": "servier/nervous-system-fornix.webp"
+  },
+  {
+   "front": "Hippocampus",
+   "back": "Seahorse-shaped structure in the temporal lobe; forms new memories",
+   "image": "servier/nervous-system-hippocampus.webp"
+  },
+  {
+   "front": "Amygdala",
+   "back": "Almond-shaped nucleus that processes fear and other emotions",
+   "image": "servier/nervous-system-amygdala.webp"
+  },
+  {
+   "front": "Cingulate gyrus",
+   "back": "Fold above the corpus callosum involved in emotion and attention",
+   "image": "servier/nervous-system-cingulate-gyrus.webp"
+  },
+  {
+   "front": "Mammillary bodies",
+   "back": "Pair of small round bumps under the brain that help with memory",
+   "image": "servier/nervous-system-mammillary-bodies.webp"
+  },
+  {
+   "front": "Caudate nucleus",
+   "back": "C-shaped basal ganglion involved in movement and learning",
+   "image": "servier/nervous-system-caudate-nucleus.webp"
+  },
+  {
+   "front": "Putamen",
+   "back": "Basal ganglion that helps control movement",
+   "image": "servier/nervous-system-putamen.webp"
+  },
+  {
+   "front": "Globus pallidus",
+   "back": "Basal ganglion that tones down unwanted movement",
+   "image": "servier/nervous-system-globus-pallidus.webp"
+  },
+  {
+   "front": "Prefrontal cortex",
+   "back": "Front of the frontal lobe; planning, decisions and personality",
+   "image": "servier/nervous-system-prefrontal-cortex.webp"
+  },
+  {
+   "front": "Primary motor cortex",
+   "back": "Strip just in front of the central sulcus that starts voluntary movements",
+   "image": "servier/nervous-system-primary-motor-cortex.webp"
+  },
+  {
+   "front": "Primary somatosensory cortex",
+   "back": "Strip just behind the central sulcus that feels touch, pain and temperature",
+   "image": "servier/nervous-system-primary-somatosensory-cortex.webp"
+  },
+  {
+   "front": "Visual cortex",
+   "back": "Area in the occipital lobe that processes what the eyes see",
+   "image": "servier/nervous-system-visual-cortex.webp"
+  },
+  {
+   "front": "Broca's area",
+   "back": "Area in the left frontal lobe for producing speech",
+   "image": "servier/nervous-system-broca-s-area.webp"
+  },
+  {
+   "front": "Wernicke's area",
+   "back": "Area in the left temporal lobe for understanding language",
+   "image": "servier/nervous-system-wernicke-s-area.webp"
+  },
+  {
+   "front": "Auditory cortex",
+   "back": "Area in the temporal lobe that processes sound",
+   "image": "servier/nervous-system-auditory-cortex.webp"
+  },
+  {
+   "front": "Dura mater",
+   "back": "Tough outer layer of the meninges",
+   "image": "servier/nervous-system-dura-mater.webp"
+  },
+  {
+   "front": "Arachnoid mater",
+   "back": "Thin web-like middle layer of the meninges",
+   "image": "servier/nervous-system-arachnoid-mater.webp"
+  },
+  {
+   "front": "Pia mater",
+   "back": "Delicate inner layer of the meninges that hugs the brain",
+   "image": "servier/nervous-system-pia-mater.webp"
+  },
+  {
+   "front": "Cell body (soma)",
+   "back": "Part of a neuron that holds the nucleus",
+   "image": "servier/nervous-system-cell-body-soma.webp"
+  },
+  {
+   "front": "Dendrite",
+   "back": "Short branch of a neuron that receives signals",
+   "image": "servier/nervous-system-dendrite.webp"
+  },
+  {
+   "front": "Axon",
+   "back": "Long fibre that carries signals away from the cell body",
+   "image": "servier/nervous-system-axon.webp"
+  },
+  {
+   "front": "Myelin sheath",
+   "back": "Fatty insulating wrap around an axon that speeds up signals",
+   "image": "servier/nervous-system-myelin-sheath.webp"
+  },
+  {
+   "front": "Node of Ranvier",
+   "back": "Gap in the myelin sheath where the signal jumps along",
+   "image": "servier/nervous-system-node-of-ranvier.webp"
+  },
+  {
+   "front": "Synapse",
+   "back": "Junction where a neuron passes its signal to the next cell",
+   "image": "servier/nervous-system-synapse.webp"
+  }
+ ]
+}

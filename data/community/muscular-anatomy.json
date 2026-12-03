@@ -1,0 +1,194 @@
+{
+ "cards": [
+  {
+   "front": "Sternocleidomastoid",
+   "back": "Neck strap from behind the ear to the breastbone; turns and bends the head",
+   "image": "servier/muscle-sternocleidomastoid.webp"
+  },
+  {
+   "front": "Trapezius",
+   "back": "Diamond-shaped upper-back muscle; lifts and pulls back the shoulders",
+   "image": "servier/muscle-trapezius.webp"
+  },
+  {
+   "front": "Deltoid",
+   "back": "Rounded shoulder cap; lifts the arm out to the side",
+   "image": "servier/muscle-deltoid.webp"
+  },
+  {
+   "front": "Pectoralis major",
+   "back": "Large chest muscle; pulls the arm across the body",
+   "image": "servier/muscle-pectoralis-major.webp"
+  },
+  {
+   "front": "Biceps brachii",
+   "back": "Front of the upper arm; bends the elbow",
+   "image": "servier/muscle-biceps-brachii.webp"
+  },
+  {
+   "front": "Triceps brachii",
+   "back": "Back of the upper arm; straightens the elbow",
+   "image": "servier/muscle-triceps-brachii.webp"
+  },
+  {
+   "front": "Brachioradialis",
+   "back": "Forearm muscle on the thumb side; helps bend the elbow",
+   "image": "servier/muscle-brachioradialis.webp"
+  },
+  {
+   "front": "Serratus anterior",
+   "back": "Saw-toothed muscle on the side of the ribs; moves the shoulder blade forward",
+   "image": "servier/muscle-serratus-anterior.webp"
+  },
+  {
+   "front": "Rectus abdominis",
+   "back": "The “six-pack”; bends the trunk forward",
+   "image": "servier/muscle-rectus-abdominis.webp"
+  },
+  {
+   "front": "External oblique",
+   "back": "Side of the belly; twists and bends the trunk",
+   "image": "servier/muscle-external-oblique.webp"
+  },
+  {
+   "front": "Latissimus dorsi",
+   "back": "Broad muscle of the mid and lower back; pulls the arm down and back",
+   "image": "servier/muscle-latissimus-dorsi.webp"
+  },
+  {
+   "front": "Infraspinatus",
+   "back": "Rotator-cuff muscle on the shoulder blade; turns the arm outward",
+   "image": "servier/muscle-infraspinatus.webp"
+  },
+  {
+   "front": "Teres major",
+   "back": "Below the shoulder blade; pulls the arm down and in",
+   "image": "servier/muscle-teres-major.webp"
+  },
+  {
+   "front": "Erector spinae",
+   "back": "Muscle columns along the spine; straighten and hold up the back",
+   "image": "servier/muscle-erector-spinae.webp"
+  },
+  {
+   "front": "Gluteus maximus",
+   "back": "Largest buttock muscle; extends the hip (standing up, climbing)",
+   "image": "servier/muscle-gluteus-maximus.webp"
+  },
+  {
+   "front": "Gluteus medius",
+   "back": "Upper outer buttock; lifts the leg out to the side",
+   "image": "servier/muscle-gluteus-medius.webp"
+  },
+  {
+   "front": "Sartorius",
+   "back": "Longest muscle in the body; runs diagonally across the front of the thigh",
+   "image": "servier/muscle-sartorius.webp"
+  },
+  {
+   "front": "Rectus femoris",
+   "back": "Middle quadriceps muscle; straightens the knee and lifts the thigh",
+   "image": "servier/muscle-rectus-femoris.webp"
+  },
+  {
+   "front": "Vastus lateralis",
+   "back": "Outer quadriceps muscle; straightens the knee",
+   "image": "servier/muscle-vastus-lateralis.webp"
+  },
+  {
+   "front": "Vastus medialis",
+   "back": "Inner quadriceps muscle just above the knee; straightens the knee",
+   "image": "servier/muscle-vastus-medialis.webp"
+  },
+  {
+   "front": "Adductor longus",
+   "back": "Inner thigh; pulls the leg toward the middle",
+   "image": "servier/muscle-adductor-longus.webp"
+  },
+  {
+   "front": "Biceps femoris",
+   "back": "Outer hamstring; bends the knee",
+   "image": "servier/muscle-biceps-femoris.webp"
+  },
+  {
+   "front": "Semitendinosus",
+   "back": "Inner hamstring; bends the knee",
+   "image": "servier/muscle-semitendinosus.webp"
+  },
+  {
+   "front": "Tibialis anterior",
+   "back": "Front of the shin; pulls the foot up",
+   "image": "servier/muscle-tibialis-anterior.webp"
+  },
+  {
+   "front": "Gastrocnemius",
+   "back": "Two-headed calf muscle; points the foot down",
+   "image": "servier/muscle-gastrocnemius.webp"
+  },
+  {
+   "front": "Soleus",
+   "back": "Flat calf muscle under the gastrocnemius; points the foot down",
+   "image": "servier/muscle-soleus.webp"
+  },
+  {
+   "front": "Muscle fascicle",
+   "back": "Bundle of muscle fibres wrapped in perimysium",
+   "image": "servier/muscle-muscle-fascicle.webp"
+  },
+  {
+   "front": "Muscle fibre",
+   "back": "Single long muscle cell with many nuclei",
+   "image": "servier/muscle-muscle-fibre.webp"
+  },
+  {
+   "front": "Myofibril",
+   "back": "Rod of contractile filaments inside a muscle fibre",
+   "image": "servier/muscle-myofibril.webp"
+  },
+  {
+   "front": "Actin",
+   "back": "Thin filament that the myosin heads pull on",
+   "image": "servier/muscle-actin.webp"
+  },
+  {
+   "front": "Myosin",
+   "back": "Thick filament whose heads pull actin during contraction",
+   "image": "servier/muscle-myosin.webp"
+  },
+  {
+   "front": "Troponin",
+   "back": "Protein on the thin filament that binds calcium to start contraction",
+   "image": "servier/muscle-troponin.webp"
+  },
+  {
+   "front": "Tropomyosin",
+   "back": "Protein strand that covers the binding sites on actin at rest",
+   "image": "servier/muscle-tropomyosin.webp"
+  },
+  {
+   "front": "Tendon",
+   "back": "Tough cord of collagen joining a muscle to a bone",
+   "image": "servier/muscle-tendon.webp"
+  },
+  {
+   "front": "Epimysium",
+   "back": "Connective tissue around the whole muscle",
+   "image": "servier/muscle-epimysium.webp"
+  },
+  {
+   "front": "Perimysium",
+   "back": "Connective tissue around each fascicle",
+   "image": "servier/muscle-perimysium.webp"
+  },
+  {
+   "front": "Endomysium",
+   "back": "Connective tissue around each muscle fibre",
+   "image": "servier/muscle-endomysium.webp"
+  },
+  {
+   "front": "Smooth muscle fibre",
+   "back": "Spindle-shaped muscle cell in the walls of organs; not under voluntary control",
+   "image": "servier/muscle-smooth-muscle-fibre.webp"
+  }
+ ]
+}

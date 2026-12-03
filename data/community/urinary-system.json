@@ -1,0 +1,74 @@
+{
+ "cards": [
+  {
+   "front": "Kidney",
+   "back": "Bean-shaped organ that filters the blood and makes urine",
+   "image": "servier/urinary-system-kidney.webp"
+  },
+  {
+   "front": "Ureter",
+   "back": "Tube carrying urine from a kidney to the bladder",
+   "image": "servier/urinary-system-ureter.webp"
+  },
+  {
+   "front": "Urinary bladder",
+   "back": "Stretchy muscular sac that stores urine",
+   "image": "servier/urinary-system-urinary-bladder.webp"
+  },
+  {
+   "front": "Urethra",
+   "back": "Tube carrying urine out of the body",
+   "image": "servier/urinary-system-urethra.webp"
+  },
+  {
+   "front": "Prostate",
+   "back": "Gland under the male bladder that surrounds the urethra and adds fluid to semen",
+   "image": "servier/urinary-system-prostate.webp"
+  },
+  {
+   "front": "Renal cortex",
+   "back": "Outer layer of the kidney, where blood is filtered",
+   "image": "servier/urinary-system-renal-cortex.webp"
+  },
+  {
+   "front": "Renal pyramids (medulla)",
+   "back": "Cone-shaped inner regions of the kidney that collect urine",
+   "image": "servier/urinary-system-renal-pyramids-medulla.webp"
+  },
+  {
+   "front": "Renal pelvis",
+   "back": "Funnel inside the kidney where urine gathers before the ureter",
+   "image": "servier/urinary-system-renal-pelvis.webp"
+  },
+  {
+   "front": "Nephron",
+   "back": "Microscopic filtering unit of the kidney; about a million in each kidney",
+   "image": "servier/urinary-system-nephron.webp"
+  },
+  {
+   "front": "Renal corpuscle",
+   "back": "Glomerulus (knot of capillaries) inside Bowman’s capsule, where blood is filtered",
+   "image": "servier/urinary-system-renal-corpuscle.webp"
+  },
+  {
+   "front": "Proximal convoluted tubule",
+   "back": "First twisted part of the tubule; takes back most water, salt and glucose",
+   "image": "servier/urinary-system-proximal-convoluted-tubule.webp"
+  },
+  {
+   "front": "Loop of Henle",
+   "back": "U-shaped part of the tubule that helps concentrate urine",
+   "image": "servier/urinary-system-loop-of-henle.webp"
+  },
+  {
+   "front": "Distal convoluted tubule",
+   "back": "Later twisted part of the tubule that fine-tunes salt balance",
+   "image": "servier/urinary-system-distal-convoluted-tubule.webp"
+  },
+  {
+   "front": "Collecting duct",
+   "back": "Gathers urine from many nephrons; ADH controls how much water it takes back",
+   "image": "servier/urinary-system-collecting-duct.webp"
+  }
+ ]
+}

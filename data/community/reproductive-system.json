@@ -1,0 +1,49 @@
+{
+ "cards": [
+  {
+   "front": "Uterus",
+   "back": "Hollow muscular organ where a fertilised egg implants and a baby grows",
+   "image": "servier/reproductive-system-uterus.webp"
+  },
+  {
+   "front": "Fallopian tube",
+   "back": "Tube from the ovary to the uterus; fertilisation usually happens here",
+   "image": "servier/reproductive-system-fallopian-tube.webp"
+  },
+  {
+   "front": "Ovary",
+   "back": "Female gonad; releases eggs and makes oestrogen and progesterone",
+   "image": "servier/reproductive-system-ovary.webp"
+  },
+  {
+   "front": "Cervix",
+   "back": "Narrow lower part of the uterus that opens into the vagina",
+   "image": "servier/reproductive-system-cervix.webp"
+  },
+  {
+   "front": "Endometrium",
+   "back": "Inner lining of the uterus that thickens each cycle and is shed in menstruation",
+   "image": "servier/reproductive-system-endometrium.webp"
+  },
+  {
+   "front": "Myometrium",
+   "back": "Thick smooth-muscle wall of the uterus that contracts in labour",
+   "image": "servier/reproductive-system-myometrium.webp"
+  },
+  {
+   "front": "Testis",
+   "back": "Male gonad; makes sperm and testosterone",
+   "image": "servier/reproductive-system-testis.webp"
+  },
+  {
+   "front": "Epididymis",
+   "back": "Coiled tube on the back of the testis where sperm mature",
+   "image": "servier/reproductive-system-epididymis.webp"
+  },
+  {
+   "front": "Sperm cell (spermatozoon)",
+   "back": "Male sex cell with a head holding DNA and a tail for swimming",
+   "image": "servier/reproductive-system-sperm-cell-spermatozoon.webp"
+  }
+ ]
+}
