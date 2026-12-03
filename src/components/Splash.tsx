@@ -7,7 +7,7 @@ const SEEN_KEY = 'osmo_splash_seen_v1';
 
 /**
  * Opening animation — the idea behind the name: letters from every course drift in and
- * soak into the Zekimo ring (osmosis), the ring swells a little with each one, then the
+ * soak into the Zekimo ring, the ring swells a little with each one, then the
  * wordmark appears and the whole thing fades into the app. Once per visit, tap to skip,
  * and never shown when animations are off.
  */
@@ -107,7 +107,7 @@ export function Splash() {
               animate={{ opacity: 1, y: 0 }}
               transition={{ delay: ALL_IN - 0.1, duration: 0.4, ease: 'easeOut' }}
             >
-              osmo
+              zekimo
             </motion.div>
           </div>
         </motion.div>

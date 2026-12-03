@@ -1,9 +1,9 @@
 {
   "source": {
-    "name": "Osmo Core Open Lexicon",
+    "name": "Zekimo Core Open Lexicon",
     "license": "CC0-1.0",
     "source_url": "https://creativecommons.org/publicdomain/zero/1.0/",
-    "attribution": "Osmo Curated Open Starter Corpus (CC0 1.0 Public Domain Dedication)"
+    "attribution": "Zekimo Curated Open Starter Corpus (CC0 1.0 Public Domain Dedication)"
   },
   "entries": [
     {"language":"es","canonical_word":"perro","part_of_speech":"noun","gender":"m","article":"el","cefr_level":"A1","semantic_domain":"animals","sense_index":1,"example_sentence":"El perro duerme tranquilo en la alfombra.","target_language":"en","translation_text":"dog","example_translation":"The dog sleeps calmly on the rug."},
