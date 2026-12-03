@@ -579,7 +579,7 @@ export function DecksView({
                     onCards={(result) => {
                       setRows((prev) => [
                         ...prev.filter((r) => r.front.trim() || r.back.trim() || r.image),
-                        ...result.cards.map((c) => ({ ...emptyRow(), front: c.front, back: c.back, choices: c.choices ?? [] })),
+                        ...result.cards.map((c) => ({ ...emptyRow(), front: c.front, back: c.back, choices: c.choices ?? [], image: c.image ?? null })),
                       ]);
                       if (!title.trim()) setTitle(result.title.slice(0, 80));
                       setImportedFrom('ai');

@@ -1,0 +1,76 @@
+# Wraps the website in an Android app (with Capacitor) and publishes a test build that can be
+# installed on a phone: https://github.com/<owner>/<repo>/releases/tag/android-test
+#
+# This is a TEST build: it is signed with a throw-away key and uses a placeholder app id
+# (see capacitor.config.json). The real id and signing key are set once the app's name is final,
+# before the first upload to Google Play.
+name: Android test build
+
+on:
+  workflow_dispatch:
+  push:
+    branches: ['app/**']
+
+permissions:
+  contents: write
+
+concurrency:
+  group: android-test
+  cancel-in-progress: true
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: 21
+
+      - run: npm install
+
+      - name: Build the web app (served from the root inside the phone app)
+        run: npm run build
+        env:
+          VITE_BASE: /
+          VITE_DONATE_URL: ${{ vars.VITE_DONATE_URL }}
+          VITE_SUPABASE_URL: ${{ vars.VITE_SUPABASE_URL }}
+          VITE_SUPABASE_ANON_KEY: ${{ vars.VITE_SUPABASE_ANON_KEY }}
+
+      - name: Add Capacitor and create the Android project
+        run: |
+          npm install --no-save @capacitor/core@9 @capacitor/cli@9 @capacitor/android@9
+          npx cap add android
+          npx cap sync android
+
+      - name: App icon
+        continue-on-error: true
+        run: |
+          mkdir -p assets
+          cp public/app-icons/icon-512.png assets/icon-only.png
+          cp public/app-icons/icon-512.png assets/icon-foreground.png
+          cp public/app-icons/maskable-512.png assets/icon-background.png
+          npx --yes @capacitor/assets generate --android
+
+      - name: Build the test app
+        run: |
+          cd android
+          chmod +x gradlew
+          ./gradlew assembleDebug --no-daemon
+          cp app/build/outputs/apk/debug/app-debug.apk "$GITHUB_WORKSPACE/osmo-test.apk"
+
+      - name: Publish it as the "android-test" release
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          gh release delete android-test --yes --cleanup-tag || true
+          gh release create android-test osmo-test.apk \
+            --prerelease \
+            --title "Android test build" \
+            --notes "Test build ${GITHUB_SHA::7}. Open this page on an Android phone, tap osmo-test.apk and allow the install. Not the Play Store version."

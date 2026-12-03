@@ -1,0 +1,8 @@
+{
+  "appId": "com.osmoflashcards.preview",
+  "appName": "Osmo",
+  "webDir": "dist",
+  "android": {
+    "allowMixedContent": false
+  }
+}

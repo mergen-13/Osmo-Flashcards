@@ -306,7 +306,8 @@ export function StudyArena({
   const siblingAnswers = useMemo(() => {
     if (!currentCard) return [];
     return allCardsForDirection
-      .filter((c) => c.promptWord === currentCard.promptWord && c.senseId !== currentCard.senseId)
+      // picture cards often share one question ("Who is this?"); those are different cards, not other meanings
+      .filter((c) => !currentCard.imageRef && c.promptWord === currentCard.promptWord && c.senseId !== currentCard.senseId)
       .map((c) => c.correctTranslation);
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [currentCard?.senseId, allCardsForDirection]);

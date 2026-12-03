@@ -47,10 +47,24 @@ interface Body {
   topic?: string;
 }
 
+interface OutPicture {
+  file?: number; // which attached file (1 = the first)
+  page?: number; // page of a PDF (1 = the first)
+  box?: number[]; // [top, left, bottom, right], each 0–1000 of the page or photo
+}
+
 interface OutCard {
   front: string;
   back: string;
   wrong?: string[];
+  picture?: OutPicture;
+}
+
+/** A picture the browser should cut out of the learner's own file and put on the card. */
+interface CardPicture {
+  file: number; // 0-based index into the files that were sent
+  page: number; // 1-based PDF page (1 for photos)
+  box: [number, number, number, number]; // top, left, bottom, right as fractions 0–1
 }
 
 function json(body: unknown, status = 200): Response {
@@ -86,6 +100,12 @@ function buildPrompt(body: Body, count: number): string {
     '  for someone who has not studied, but clearly wrong for someone who has. Never a synonym of the right answer,',
     '  never "all of the above" or "none of the above".',
     '- "title": a short name for the deck (max 60 characters).',
+    '- "picture" (optional): when the material shows a drawing, photo, diagram, map, symbol or labelled part that',
+    '  a card is about, point to it so it can be shown on the card. "file" is the number of the attached file',
+    '  (1 = first), "page" is the page number for a PDF (1 for photos), and "box" is [top, left, bottom, right]',
+    '  on a 0-1000 scale of that page or photo. Box the picture only, tightly, WITHOUT its caption or label, so the',
+    '  picture never shows the answer. For such a card, ask about what is shown ("Who is this?", "What is this',
+    '  part called?") and put the name on the back. Leave "picture" out for cards about plain text.',
     body.topic ? `- The learner says this is about: ${body.topic.slice(0, 200)}` : '',
   ]
     .filter(Boolean)
@@ -104,6 +124,15 @@ const RESPONSE_SCHEMA = {
           front: { type: 'STRING' },
           back: { type: 'STRING' },
           wrong: { type: 'ARRAY', items: { type: 'STRING' } },
+          picture: {
+            type: 'OBJECT',
+            properties: {
+              file: { type: 'INTEGER' },
+              page: { type: 'INTEGER' },
+              box: { type: 'ARRAY', items: { type: 'INTEGER' } },
+            },
+            required: ['file', 'box'],
+          },
         },
         required: ['front', 'back', 'wrong'],
       },
@@ -112,14 +141,31 @@ const RESPONSE_SCHEMA = {
   required: ['title', 'cards'],
 };
 
-function cleanCards(raw: OutCard[], count: number): Array<{ front: string; back: string; choices: string[] }> {
+/** Keeps a picture only if it points at a real file and a sensible area. */
+function cleanPicture(p: OutPicture | undefined, fileCount: number): CardPicture | undefined {
+  if (!p || !Array.isArray(p.box) || p.box.length !== 4) return undefined;
+  const file = Math.round(Number(p.file ?? 1)) - 1;
+  if (!(file >= 0 && file < fileCount)) return undefined;
+  const [top, left, bottom, right] = p.box.map((n) => Math.min(1, Math.max(0, Number(n) / 1000)));
+  if (![top, left, bottom, right].every(Number.isFinite)) return undefined;
+  // too small to recognise, or basically the whole page (which would show every label)
+  if (bottom - top < 0.03 || right - left < 0.03) return undefined;
+  if (bottom - top > 0.97 && right - left > 0.97) return undefined;
+  return { file, page: Math.max(1, Math.round(Number(p.page ?? 1)) || 1), box: [top, left, bottom, right] };
+}
+
+type CleanCard = { front: string; back: string; choices: string[]; picture?: CardPicture };
+
+function cleanCards(raw: OutCard[], count: number, fileCount: number): CleanCard[] {
   const seen = new Set<string>();
-  const out: Array<{ front: string; back: string; choices: string[] }> = [];
+  const out: CleanCard[] = [];
   for (const c of raw ?? []) {
     const front = String(c?.front ?? '').trim().slice(0, 300);
     const back = String(c?.back ?? '').trim().slice(0, 300);
     if (!front || !back) continue;
-    const key = front.toLowerCase();
+    const picture = cleanPicture(c.picture, fileCount);
+    // "Who is this?" is asked of many pictures, so picture cards are told apart by their answer too
+    const key = picture ? `${front.toLowerCase()}|${back.toLowerCase()}` : front.toLowerCase();
     if (seen.has(key)) continue;
     seen.add(key);
     const choices = Array.from(
@@ -129,7 +175,7 @@ function cleanCards(raw: OutCard[], count: number): Array<{ front: string; back:
           .filter((w) => w && w.toLowerCase() !== back.toLowerCase()),
       ),
     ).slice(0, 3);
-    out.push({ front, back, choices });
+    out.push(picture ? { front, back, choices, picture } : { front, back, choices });
     if (out.length >= count) break;
   }
   return out;
@@ -183,7 +229,11 @@ Deno.serve(async (req) => {
   if (total > MAX_TOTAL_BASE64) return json({ error: 'Too much at once. Try fewer pages.' }, 413);
 
   const count = Math.min(60, Math.max(5, Math.round(body.count ?? 20)));
-  const parts: unknown[] = files.map((f) => ({ inline_data: { mime_type: f.mimeType, data: f.data } }));
+  // Each file is announced by number, so the model can say which one a picture comes from
+  const parts: unknown[] = files.flatMap((f, i) => [
+    { text: `File ${i + 1}:` },
+    { inline_data: { mime_type: f.mimeType, data: f.data } },
+  ]);
   if (text) parts.push({ text: `Material:\n${text}` });
   parts.push({ text: buildPrompt(body, count) });
 
@@ -241,7 +291,7 @@ Deno.serve(async (req) => {
   } catch {
     return json({ error: 'The AI answer was cut off. Try fewer cards.' }, 502);
   }
-  const cards = cleanCards(parsed.cards ?? [], count);
+  const cards = cleanCards(parsed.cards ?? [], count, files.length);
   if (cards.length === 0) return json({ error: 'No cards could be made from that. Try another file.' }, 422);
 
   // Count it against this month's limit
