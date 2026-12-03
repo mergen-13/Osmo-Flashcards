@@ -119,7 +119,7 @@ export function ModerationView({ uiLang }: { uiLang: UiLanguage }) {
           </div>
           <div className="va-card p-4">
             <p className="mb-3 text-sm font-bold text-slate-700 dark:text-slate-200">
-              {t(uiLang, 'Devices that opened Osmo, last 30 days', 'Osmo’yu açan cihazlar, son 30 gün')}
+              {t(uiLang, 'Devices that opened Zekimo, last 30 days', 'Zekimo’yu açan cihazlar, son 30 gün')}
             </p>
             <div className="flex h-32 items-end gap-1">
               {stats.daily.map((d) => (
@@ -134,8 +134,8 @@ export function ModerationView({ uiLang }: { uiLang: UiLanguage }) {
             <p className="mt-2 text-xs text-slate-500">
               {t(
                 uiLang,
-                '“Came back after a week” is the number to watch: of people who first opened Osmo 8–14 days ago, how many returned 7+ days later.',
-                '“Bir hafta sonra döndü” en önemli sayı: Osmo’yu ilk kez 8–14 gün önce açanların kaçı 7+ gün sonra geri geldi.',
+                '“Came back after a week” is the number to watch: of people who first opened Zekimo 8–14 days ago, how many returned 7+ days later.',
+                '“Bir hafta sonra döndü” en önemli sayı: Zekimo’yu ilk kez 8–14 gün önce açanların kaçı 7+ gün sonra geri geldi.',
               )}
             </p>
           </div>

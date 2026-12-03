@@ -4,7 +4,7 @@ The card pictures in this folder are made from **Servier Medical Art** (SMART) d
 https://smart.servier.com, licensed under Creative Commons Attribution 4.0
 (https://creativecommons.org/licenses/by/4.0/).
 
-Changes made by Osmo: drawings were taken from the SMART PowerPoint kits, cropped and resized,
+Changes made by Zekimo: drawings were taken from the SMART PowerPoint kits, cropped and resized,
 their text labels and pointer lines removed, and a red ring (or a highlight that fades the rest of
 the drawing) added to show the part each card asks about. Where SMART's own labels existed, the ring
 sits where SMART's label pointed.

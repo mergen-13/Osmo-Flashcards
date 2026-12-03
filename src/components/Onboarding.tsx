@@ -143,7 +143,7 @@ export function Onboarding({ uiLang, entries, loadingCourses, onChangeUiLang, on
   const choices = useMemo(() => COURSES.filter((c) => !c.deckId), []);
 
   return (
-    <div className="fixed inset-0 z-[60] flex flex-col overflow-y-auto bg-[var(--o-page,#ffffff)] dark:bg-slate-950" role="dialog" aria-modal="true" aria-label={t(uiLang, 'Get started with Osmo', 'Osmo’ya başla')}>
+    <div className="fixed inset-0 z-[60] flex flex-col overflow-y-auto bg-[var(--o-page,#ffffff)] dark:bg-slate-950" role="dialog" aria-modal="true" aria-label={t(uiLang, 'Get started with Zekimo', 'Zekimo’ya başla')}>
       <div className="absolute inset-0 -z-10 bg-white dark:bg-slate-950" aria-hidden="true" />
       <div className="mx-auto flex w-full max-w-xl flex-1 flex-col px-5 pb-8 pt-4">
         <div className="flex items-center gap-3">

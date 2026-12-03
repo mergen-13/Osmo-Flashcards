@@ -1,5 +1,5 @@
 # Chinese (Mandarin, simplified characters): pinyin, pinyin words you already know, first characters, first words.
-# Written for Osmo. P lines: pinyin on the front, meaning on the back, characters shown afterwards.
+# Written for Zekimo. P lines: pinyin on the front, meaning on the back, characters shown afterwards.
 @lang zh | Chinese
 @deck pinyin | Pinyin: how Chinese sounds are spelled | Chinese has no alphabet, so learners use pinyin: Latin letters plus four tone marks. Most letters sound as you expect. These are the ones that do not.
 @level Sounds

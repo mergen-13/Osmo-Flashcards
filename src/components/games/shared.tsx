@@ -4,7 +4,7 @@ import type { StudyCard, UiLanguage } from '../../types/vocab';
 import { t } from '../../lib/i18n';
 
 /**
- * Pieces every Osmo game shares: names/colours, best scores, the start and end screens,
+ * Pieces every Zekimo game shares: names/colours, best scores, the start and end screens,
  * and the little "+10" text that floats up when you score.
  */
 export type GameKind = 'match' | 'meteor' | 'rush' | 'blocks' | 'pop';

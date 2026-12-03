@@ -4,7 +4,7 @@
  *
  * Each course teaches the letters first, then whole words to sound out (mostly words the
  * learner already knows, so reading them is its own reward), then a first vocabulary.
- * The lists are written for Osmo (scripts/script_courses/*.txt, built by
+ * The lists are written for Zekimo (scripts/script_courses/*.txt, built by
  * scripts/build_script_courses.py) and downloaded in the background.
  */
 import type {

@@ -1,6 +1,6 @@
 /**
  * Reads an Anki deck file (.apkg or .colpkg) in the browser and turns its notes
- * into Osmo cards. Nothing is uploaded: the file never leaves this device.
+ * into Zekimo cards. Nothing is uploaded: the file never leaves this device.
  *
  * Handles old exports (collection.anki2 / .anki21) and new ones (collection.anki21b,
  * zstd-compressed), Basic notes (front/back), Cloze notes ({{c1::…}}) and pictures.

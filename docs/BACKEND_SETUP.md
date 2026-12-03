@@ -1,6 +1,6 @@
-# Turning on Osmo's online features
+# Turning on Zekimo's online features
 
-Osmo works without any of this. Visitors study as guests and their progress stays in their browser.
+Zekimo works without any of this. Visitors study as guests and their progress stays in their browser.
 Follow these steps when you want **accounts, cloud sync, publishing decks and reporting**.
 Budget about 30 minutes for the first time. Everything here is free to start.
 
@@ -39,7 +39,7 @@ Budget about 30 minutes for the first time. Everything here is free to start.
 
 **Google sign-in** (optional, but most people prefer it):
 
-1. Go to <https://console.cloud.google.com> → create a project → **APIs & Services → OAuth consent screen** (External, app name "Osmo").
+1. Go to <https://console.cloud.google.com> → create a project → **APIs & Services → OAuth consent screen** (External, app name "Zekimo").
 2. Under **Credentials → Create credentials → OAuth client ID**, choose Web application. Under "Authorized redirect URIs" paste the callback URL shown in Supabase under **Authentication → Providers → Google**.
 3. Paste the Google **Client ID** and **Client secret** into that same Supabase page and enable it.
 
@@ -109,11 +109,11 @@ Paste the whole file into the SQL Editor and **Run** again. It's safe to re-run;
 | Moderation queue, reported decks, feedback inbox, usage numbers | Settings → Moderation (only for `moderator`/`admin` roles) |
 | AI deck maker (PDF, photos, or notes → cards with 3 wrong answers each) | Decks → New deck → Make with AI, or Home → + → Make a deck with AI |
 | Anki import (.apkg, with pictures and cloze cards; stays on the device) | Decks → New deck → Import from Quizlet / Anki |
-| Install on a phone (works offline) | Settings → Put Osmo on your phone |
+| Install on a phone (works offline) | Settings → Put Zekimo on your phone |
 | Send feedback | Settings → Send feedback |
 | Privacy policy and terms | `/privacy.html`, `/terms.html` (drafts: have a lawyer check them) |
 
-**Usage numbers** count devices, not people, using a random id. "Came back after a week" is the share of devices first seen 8–14 days ago that opened Osmo again 7+ days later. That's the number that tells you whether Osmo is working.
+**Usage numbers** count devices, not people, using a random id. "Came back after a week" is the share of devices first seen 8–14 days ago that opened Zekimo again 7+ days later. That's the number that tells you whether Zekimo is working.
 
 ## Still to do
 

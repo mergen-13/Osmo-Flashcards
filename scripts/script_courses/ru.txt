@@ -1,5 +1,5 @@
 # Russian: Cyrillic alphabet, sound-it-out words, first words.
-# Written for Osmo. Line formats are explained in scripts/build_script_courses.py.
+# Written for Zekimo. Line formats are explained in scripts/build_script_courses.py.
 @lang ru | Russian
 @deck alphabet | Russian alphabet | All 33 Cyrillic letters and the sound each one makes. Friendly look-alikes first, new shapes last.
 L | А а | a | like a in "father" | атом | atom

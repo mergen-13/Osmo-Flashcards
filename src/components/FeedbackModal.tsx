@@ -75,7 +75,7 @@ export function FeedbackModal({ uiLang, page, onClose }: { uiLang: UiLanguage; p
               maxLength={2000}
               value={message}
               onChange={(e) => setMessage(e.target.value)}
-              placeholder={t(uiLang, 'What would make Osmo better?', 'Osmo’yu ne daha iyi yapar?')}
+              placeholder={t(uiLang, 'What would make Zekimo better?', 'Zekimo’yu ne daha iyi yapar?')}
               aria-label={t(uiLang, 'Message', 'Mesaj')}
               className="va-input w-full px-3 py-2 text-sm"
             />

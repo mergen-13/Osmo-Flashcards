@@ -87,7 +87,7 @@ async function startServer() {
   }
 
   app.listen(port, '0.0.0.0', () => {
-    console.log(`Osmo listening on http://0.0.0.0:${port}`);
+    console.log(`Zekimo listening on http://0.0.0.0:${port}`);
   });
 }
 

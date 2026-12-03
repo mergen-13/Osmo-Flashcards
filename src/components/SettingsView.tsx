@@ -601,7 +601,7 @@ export function SettingsView({
             >
               <span className="flex items-center gap-3 font-bold text-slate-900 dark:text-slate-100">
                 <InstallIcon className="h-5 w-5 shrink-0 va-accent-text" aria-hidden="true" />
-                {t(uiLang, 'Put Osmo on your phone', 'Osmo’yu telefonuna ekle')}
+                {t(uiLang, 'Put Zekimo on your phone', 'Zekimo’yu telefonuna ekle')}
               </span>
               <span className="text-xl font-black text-slate-400" aria-hidden="true">›</span>
             </button>
@@ -610,8 +610,8 @@ export function SettingsView({
                 {pwa.ios
                   ? t(
                       uiLang,
-                      'In Safari, tap the Share button, then “Add to Home Screen”. Osmo opens like an app and works offline.',
-                      'Safari’de Paylaş düğmesine, sonra “Ana Ekrana Ekle”ye dokun. Osmo uygulama gibi açılır ve çevrimdışı çalışır.',
+                      'In Safari, tap the Share button, then “Add to Home Screen”. Zekimo opens like an app and works offline.',
+                      'Safari’de Paylaş düğmesine, sonra “Ana Ekrana Ekle”ye dokun. Zekimo uygulama gibi açılır ve çevrimdışı çalışır.',
                     )
                   : t(
                       uiLang,
@@ -1123,8 +1123,8 @@ export function SettingsView({
                   : settings.visualTheme === 'osmo'
                       ? t(
                           uiLang,
-                          'Osmo uses solid chunky surfaces with thick outlines — no glass blur or glow.',
-                          'Osmo teması kalın çizgili, düz ve tombul yüzeyler kullanır — cam bulanıklığı veya parıltı yok.',
+                          'Zekimo uses solid chunky surfaces with thick outlines — no glass blur or glow.',
+                          'Zekimo teması kalın çizgili, düz ve tombul yüzeyler kullanır — cam bulanıklığı veya parıltı yok.',
                         )
                       : t(
                           uiLang,

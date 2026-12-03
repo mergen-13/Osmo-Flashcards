@@ -1,4 +1,4 @@
-# Adaptive learning in Osmo
+# Adaptive learning in Zekimo
 
 How a study session decides what to ask, how it asks it, and what counts as progress.
 

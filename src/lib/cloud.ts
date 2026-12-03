@@ -1,7 +1,7 @@
 /**
  * Optional online features (accounts, publishing decks, community review).
  *
- * Osmo works fully offline as a guest: progress lives in this browser.
+ * Zekimo works fully offline as a guest: progress lives in this browser.
  * When VITE_SUPABASE_URL and VITE_SUPABASE_ANON_KEY are set (see docs/BACKEND_SETUP.md),
  * people can create an account to sync, publish decks and report bad content.
  * Without them, every function here is a safe no-op and the UI hides the online bits.
@@ -9,7 +9,7 @@
 import { createClient, type Session, type SupabaseClient } from '@supabase/supabase-js';
 import type { VocabularyDeck } from '../types/vocab';
 
-// Osmo's Supabase project. The publishable key is meant to be public: the
+// Zekimo's Supabase project. The publishable key is meant to be public: the
 // database rules (Row Level Security in supabase/schema.sql) keep data safe.
 // Set VITE_SUPABASE_URL / VITE_SUPABASE_ANON_KEY to point at another project.
 const SUPABASE_URL = (import.meta.env.VITE_SUPABASE_URL as string | undefined) || 'https://ggwpnhhjnwxugxlbqgbg.supabase.co';

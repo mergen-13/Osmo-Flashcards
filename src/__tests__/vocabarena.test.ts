@@ -19,7 +19,7 @@ import {
   type LocalWorkspaceState,
 } from '../services/vocabStore';
 
-describe('Osmo Core Study & Distractor Engine', () => {
+describe('Zekimo Core Study & Distractor Engine', () => {
   const starterEntries = getStarterRawEntries();
 
   it('builds directional StudyCards for all 4 supported modes and preserves Spanish article/gender', () => {
@@ -63,7 +63,7 @@ describe('Osmo Core Study & Distractor Engine', () => {
   });
 });
 
-describe('Osmo FSRS Spaced Repetition', () => {
+describe('Zekimo FSRS Spaced Repetition', () => {
   it('assigns shorter interval on incorrect answer and progressively longer interval on correct answers', () => {
     const now = new Date('2026-12-01T10:00:00Z');
     const wrongState = scheduleSrsOutcome(undefined, 's1', 'es-en', false, now, false);
@@ -86,7 +86,7 @@ describe('Osmo FSRS Spaced Repetition', () => {
   });
 });
 
-describe('Osmo XP, Anti-Farming & Streak Rules', () => {
+describe('Zekimo XP, Anti-Farming & Streak Rules', () => {
   it('prevents XP farming on session retries and same-day repeats', () => {
     const first = evaluateAnswerXp({
       isCorrect: true,
@@ -134,7 +134,7 @@ describe('Osmo XP, Anti-Farming & Streak Rules', () => {
   });
 });
 
-describe('Osmo Social Permissions & Importer Validation', () => {
+describe('Zekimo Social Permissions & Importer Validation', () => {
   it('respects leaderboard privacy and friend-only filtering', () => {
     const base = loadLocalWorkspace();
     const state: LocalWorkspaceState = {
@@ -201,7 +201,7 @@ describe('Osmo Social Permissions & Importer Validation', () => {
   });
 });
 
-describe('Osmo Spanish A1–C2 Corpus Splitter', () => {
+describe('Zekimo Spanish A1–C2 Corpus Splitter', () => {
   it('extracts el/la articles and feminine el-noun exceptions accurately', () => {
     expect(extractSpanishNounInfo('el perro', 'noun')).toEqual({
       canonicalWord: 'perro',
@@ -342,7 +342,7 @@ import {
   validateBackgroundImageFile,
 } from '../lib/customization';
 
-describe('Osmo Customization System (7 Themes, Font Pairings, Validation & Persistence)', () => {
+describe('Zekimo Customization System (7 Themes, Font Pairings, Validation & Persistence)', () => {
   it('defines all 7 distinct themes (no Frosted Glass) and exact theme-default font pairings', () => {
     expect(VISUAL_THEMES.map((t) => t.id)).toEqual([
       'osmo',

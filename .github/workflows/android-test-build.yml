@@ -1,9 +1,8 @@
 # Wraps the website in an Android app (with Capacitor) and publishes a test build that can be
 # installed on a phone: https://github.com/<owner>/<repo>/releases/tag/android-test
 #
-# This is a TEST build: it is signed with a throw-away key and uses a placeholder app id
-# (see capacitor.config.json). The real id and signing key are set once the app's name is final,
-# before the first upload to Google Play.
+# This is a TEST build: it is signed with a throw-away key. The Play Store build uses the same
+# app id (see capacitor.config.json) but its own signing key, kept in the repository secrets.
 name: Android test build
 
 on:
@@ -63,14 +62,14 @@ jobs:
           cd android
           chmod +x gradlew
           ./gradlew assembleDebug --no-daemon
-          cp app/build/outputs/apk/debug/app-debug.apk "$GITHUB_WORKSPACE/osmo-test.apk"
+          cp app/build/outputs/apk/debug/app-debug.apk "$GITHUB_WORKSPACE/zekimo-test.apk"
 
       - name: Publish it as the "android-test" release
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
           gh release delete android-test --yes --cleanup-tag || true
-          gh release create android-test osmo-test.apk \
+          gh release create android-test zekimo-test.apk \
             --prerelease \
             --title "Android test build" \
-            --notes "Test build ${GITHUB_SHA::7}. Open this page on an Android phone, tap osmo-test.apk and allow the install. Not the Play Store version."
+            --notes "Test build ${GITHUB_SHA::7}. Open this page on an Android phone, tap zekimo-test.apk and allow the install. Not the Play Store version."

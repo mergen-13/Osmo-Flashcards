@@ -1,5 +1,5 @@
 # Greek: alphabet, letter pairs, sound-it-out words, first words, and Ancient Greek.
-# Written for Osmo. Readings follow modern pronunciation (dh = th in "this", h = rough h).
+# Written for Zekimo. Readings follow modern pronunciation (dh = th in "this", h = rough h).
 @lang el | Greek
 @deck alphabet | Greek alphabet | The 24 letters with their modern sounds, and the ancient sound where it differs.
 L | Α α | a | like a in "father" | αγάπη=agápi | love

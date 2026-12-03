@@ -22,7 +22,7 @@ import { PopGame } from './games/PopGame';
 export { GAME_META, bestKeyFor, loadBest, type GameKind } from './games/shared';
 
 /**
- * Osmo's word games. Each one is its own idea (not a copy of another app):
+ * Zekimo's word games. Each one is its own idea (not a copy of another app):
  *  - Link Up: two columns, link a word to its meaning; three quick rounds against the clock.
  *  - Meteor Defense: words fall toward your base; tap the right meaning to fire at the lowest one.
  *  - Rush: 60 seconds of "right or wrong?" pairs; streaks raise your multiplier and buy time.

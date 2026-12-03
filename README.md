@@ -1,6 +1,6 @@
-# Osmo
+# Zekimo
 
-Osmo is a flashcard app with ready-made decks: multiple-choice cards, FSRS spaced repetition (`ts-fsrs`), daily goals and streaks, leagues, and decks you can make, share and publish. It has courses for Spanish, French, Japanese and English ↔ Turkish, an English/Turkish interface, and light and dark modes.
+Zekimo is a flashcard app with ready-made decks: multiple-choice cards, FSRS spaced repetition (`ts-fsrs`), daily goals and streaks, leagues, and decks you can make, share and publish. It has courses for Spanish, French, Japanese and English ↔ Turkish, an English/Turkish interface, and light and dark modes.
 
 **Levels follow each language's real scale:** CEFR A1–C2 for European languages, JLPT N5–N1 for Japanese, TOPIK 1–6 for Korean and HSK 1–6 for Chinese (see `src/lib/levels.ts`).
 
@@ -13,13 +13,13 @@ Osmo is a flashcard app with ready-made decks: multiple-choice cards, FSRS space
 - **Frontend:** React 19, TypeScript, Vite, Tailwind CSS v4 (`npm run build` outputs pure static files in `dist/`).
 - **Persistence:** Runs 100% locally in your browser using `localStorage` and `IndexedDB`, plus pre-split static JSON shards in `/public/data/spanish/`.
 - **Server-Side Dataset Fetch:** Node/Express server (`server.ts`) + CLI script (`scripts/fetch_github_spanish.ts`) fetch public GitHub Spanish vocabulary datasets via standard server-side `fetch()`, preserve the raw original files under `data/github/`, and prepare normalized JSON corpora under `data/processed/`.
-- **No environment variables required:** Osmo builds and runs with no keys at all. Optional extras (donation link, Supabase accounts) are configured in `.env`. See `.env.example`.
+- **No environment variables required:** Zekimo builds and runs with no keys at all. Optional extras (donation link, Supabase accounts) are configured in `.env`. See `.env.example`.
 
 ---
 
 ## 2. Public Spanish Vocabulary Datasets (GitHub Server-Side Fetch)
 
-Original dataset files are downloaded directly from GitHub via server-side `fetch()`, preserved verbatim in `data/github/`, and processed into normalized Osmo entries in `data/processed/`:
+Original dataset files are downloaded directly from GitHub via server-side `fetch()`, preserved verbatim in `data/github/`, and processed into normalized Zekimo entries in `data/processed/`:
 
 - **`doozan/spanish_data`** (`CC-BY-SA-3.0` / `CC-BY-SA-4.0`, derived from Wiktionary + HermitDave `FrequencyWords`)
   - Preserved originals: `data/github/doozan-spanish-data/{README.md, LICENSE, frequency.csv, es_merged_50k.txt, es-en.data}`
@@ -38,7 +38,7 @@ Or via the running server (`POST /api/datasets/github-spanish/sync`, `GET /api/d
 
 ## 3. Vocabulary Dataset Format & Level Splitting
 
-Osmo ships with `data/vocab_starter.json` (`CC0-1.0` starter corpus covering `A1`–`C2` for `es↔en` and `en↔tr`), templates in `data/vocab_template.csv` and `data/vocab_template.json`, and pre-split Spanish `A1`–`C2` JSON shards in `public/data/spanish/`.
+Zekimo ships with `data/vocab_starter.json` (`CC0-1.0` starter corpus covering `A1`–`C2` for `es↔en` and `en↔tr`), templates in `data/vocab_template.csv` and `data/vocab_template.json`, and pre-split Spanish `A1`–`C2` JSON shards in `public/data/spanish/`.
 
 **CSV Columns:**
 ```csv
@@ -75,7 +75,7 @@ sound out (mostly words the learner already knows) and a first vocabulary. Lesso
 that order. Letter decks also have a **Chart** button that shows the whole alphabet at once.
 
 The lists are plain text in `scripts/script_courses/` (one card per line) and were written for
-Osmo. To change a card, edit the text file and rebuild:
+Zekimo. To change a card, edit the text file and rebuild:
 
 ```bash
 python3 scripts/build_script_courses.py            # writes public/data/scripts/*.json

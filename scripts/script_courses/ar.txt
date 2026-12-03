@@ -1,5 +1,5 @@
 # Arabic (Modern Standard): alphabet, vowel marks, sound-it-out words, first words.
-# Written for Osmo. Long vowels are ā ī ū; dotted letters (ḥ ṣ ḍ ṭ ẓ) are the "heavy" sounds.
+# Written for Zekimo. Long vowels are ā ī ū; dotted letters (ḥ ṣ ḍ ṭ ẓ) are the "heavy" sounds.
 @lang ar | Arabic
 @deck alphabet | Arabic alphabet | The 28 letters, read right to left, plus the four extra shapes you meet in every text.
 L | ا | ā | alif: a long a as in "father"; at the start of a word it carries a short vowel | باب=bāb | door | a, aa, alif

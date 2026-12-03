@@ -105,8 +105,8 @@ export const ALLOWED_IMAGE_MIME_TYPES = new Set([
 export const VISUAL_THEMES: ThemeMeta[] = [
   {
     id: 'osmo',
-    nameEn: 'Osmo',
-    nameTr: 'Osmo',
+    nameEn: 'Zekimo',
+    nameTr: 'Zekimo',
     taglineEn: 'Chunky · Playful · Default',
     taglineTr: 'Tombul · Eğlenceli · Varsayılan',
     descriptionEn:
@@ -305,7 +305,7 @@ export const FONT_OPTIONS: FontMeta[] = [
 ];
 
 export const ACCENT_SWATCHES: AccentSwatch[] = [
-  { nameEn: 'Osmo Coral', nameTr: 'Osmo Mercanı', hex: '#F2552C' },
+  { nameEn: 'Zekimo Coral', nameTr: 'Zekimo Mercanı', hex: '#F2552C' },
   { nameEn: 'Grape', nameTr: 'Üzüm', hex: '#8E5CF7' },
   { nameEn: 'Lime', nameTr: 'Misket', hex: '#4CB71A' },
   { nameEn: 'Emerald', nameTr: 'Zümrüt', hex: '#059669' },

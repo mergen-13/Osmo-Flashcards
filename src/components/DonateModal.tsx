@@ -23,7 +23,7 @@ export function DonateModal({ isOpen, onClose, uiLang }: DonateModalProps) {
       <div className="va-modal w-full max-w-md p-6" onClick={(e) => e.stopPropagation()}>
         <div className="flex items-start justify-between gap-4">
           <h2 id="donate-title" className="font-display text-2xl text-slate-900 dark:text-slate-100">
-            {t(uiLang, 'Keep Osmo free', 'Osmo’yu ücretsiz tut')}
+            {t(uiLang, 'Keep Zekimo free', 'Zekimo’yu ücretsiz tut')}
           </h2>
           <button
             type="button"
@@ -38,8 +38,8 @@ export function DonateModal({ isOpen, onClose, uiLang }: DonateModalProps) {
         <p className="mt-3 text-sm leading-relaxed text-slate-600 dark:text-slate-300">
           {t(
             uiLang,
-            'Osmo is built by a couple of students. There are no ads and every deck is free. If it has helped you learn, a small donation pays for the servers and keeps it that way.',
-            'Osmo’yu birkaç öğrenci geliştiriyor. Reklam yok, her deste ücretsiz. Öğrenmene yardımı olduysa küçük bir bağış sunucu masraflarını karşılar ve böyle kalmasını sağlar.',
+            'Zekimo is built by a couple of students. There are no ads and every deck is free. If it has helped you learn, a small donation pays for the servers and keeps it that way.',
+            'Zekimo’yu birkaç öğrenci geliştiriyor. Reklam yok, her deste ücretsiz. Öğrenmene yardımı olduysa küçük bir bağış sunucu masraflarını karşılar ve böyle kalmasını sağlar.',
           )}
         </p>
 

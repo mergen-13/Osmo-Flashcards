@@ -512,7 +512,7 @@ export function DecksView({
                   >
                     <Icon className={`h-3.5 w-3.5 ${tab === 'ai' ? 'text-[#E8A400]' : ''}`} aria-hidden="true" />
                     {tab === 'pick'
-                      ? t(uiLang, 'Pick from Osmo', 'Osmo’dan seç')
+                      ? t(uiLang, 'Pick from Zekimo', 'Zekimo’dan seç')
                       : tab === 'write'
                         ? t(uiLang, 'Write my own', 'Kendim yazayım')
                         : tab === 'ai'
@@ -767,7 +767,7 @@ export function DecksView({
         ))}
       </div>
 
-      {/* Courses that come with Osmo: pin any of them to Home */}
+      {/* Courses that come with Zekimo: pin any of them to Home */}
       {(filterLang === 'all' || COURSES.some((c) => c.id === filterLang)) && filterLang !== 'mine' && (
         <DeckSection title={t(uiLang, 'Courses', 'Kurslar')}>
           {COURSES.filter((c) => filterLang === 'all' || c.id === filterLang || (filterLang === 'kanji' && c.id === 'radicals')).map((c) => {

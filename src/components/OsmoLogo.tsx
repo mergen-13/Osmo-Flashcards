@@ -1,7 +1,7 @@
 import type { CSSProperties } from 'react';
 
 /**
- * The Osmo mark: a round "o" whose ring is open at the top right, with a small drop
+ * The Zekimo mark: a round "o" whose ring is open at the top right, with a small drop
  * passing through the gap — a word soaking in (osmosis), with a second drop on its way.
  */
 export function OsmoMark({ className = '', style }: { className?: string; style?: CSSProperties }) {
@@ -23,11 +23,11 @@ export function OsmoMark({ className = '', style }: { className?: string; style?
   );
 }
 
-/** Wordmark: "osm" in the brand type, with the mark as the final "o". */
+/** Wordmark: "zekim" in the brand type, with the mark as the final "o". */
 export function OsmoWordmark({ className = '' }: { className?: string }) {
   return (
-    <span className={`osmo-wordmark inline-flex items-baseline ${className}`} aria-label="Osmo" role="img">
-      <span aria-hidden="true">osm</span>
+    <span className={`osmo-wordmark inline-flex items-baseline ${className}`} aria-label="Zekimo" role="img">
+      <span aria-hidden="true">zekim</span>
       <OsmoMark className="osmo-wordmark-mark" />
     </span>
   );

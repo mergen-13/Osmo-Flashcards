@@ -301,7 +301,7 @@ export function parseImportPayload(
         sourceMeta: {
           name: 'Spanish A1–C2 Corpus Import',
           license: 'Open / User-Provided Corpus',
-          attribution: 'Split A1–C2 via Osmo',
+          attribution: 'Split A1–C2 via Zekimo',
         },
       };
     }

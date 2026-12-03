@@ -1,6 +1,6 @@
 """
 Library decks illustrated with Servier Medical Art (SMART, https://smart.servier.com, CC BY 4.0).
-Card names follow standard anatomy and histology textbooks; the short explanations are written for Osmo.
+Card names follow standard anatomy and histology textbooks; the short explanations are written for Zekimo.
 
     python3 scripts/servier_decks.py        (needs the prepared slides, see servier_pics.py)
 """
@@ -414,7 +414,7 @@ def build(only=None):
         meta = {
             'id': f'featured-{key}', 'file': f'{key}.json', 'title': deck['title'],
             'description': f"{deck['description']} {CREDIT}", 'direction': 'en-en', 'level': deck['level'],
-            'author': 'Osmo', 'count': len(cards), 'category': deck['category'], 'icon': deck['icon'],
+            'author': 'Zekimo', 'count': len(cards), 'category': deck['category'], 'icon': deck['icon'],
         }
         ids = [d['id'] for d in index['decks']]
         if meta['id'] in ids:

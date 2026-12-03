@@ -442,8 +442,8 @@ export function SocialView({
               <p className="mt-3 text-xs text-slate-500 dark:text-slate-400">
                 {t(
                   uiLang,
-                  'Share your invite link above to connect with friends studying on Osmo.',
-                  'Osmo’da çalışan arkadaşlarınla bağlantı kurmak için yukarıdaki davet bağlantını paylaş.',
+                  'Share your invite link above to connect with friends studying on Zekimo.',
+                  'Zekimo’da çalışan arkadaşlarınla bağlantı kurmak için yukarıdaki davet bağlantını paylaş.',
                 )}
               </p>
             ) : (

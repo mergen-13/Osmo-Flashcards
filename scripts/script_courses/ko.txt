@@ -1,5 +1,5 @@
 # Korean: Hangul letters, reading whole blocks, sound-it-out words, first words.
-# Written for Osmo. Readings use the Revised Romanization of Korean.
+# Written for Zekimo. Readings use the Revised Romanization of Korean.
 @lang ko | Korean
 @deck alphabet | Hangul letters | The 40 letters of the Korean alphabet. Vowels first, then consonants, then the combined and doubled ones.
 L | ㅏ | a | like a in "father" | 아이=ai | child

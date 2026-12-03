@@ -1,5 +1,5 @@
 -- =============================================================================
--- Osmo database setup (Supabase / Postgres)
+-- Zekimo database setup (Supabase / Postgres)
 -- Paste this whole file into Supabase → SQL Editor → New query → Run.
 -- It is safe to run again; it only creates what's missing.
 -- =============================================================================

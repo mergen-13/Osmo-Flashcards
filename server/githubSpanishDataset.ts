@@ -442,7 +442,7 @@ export async function downloadAndPrepareGithubSpanishDatasets(
   // Download all files directly from GitHub via server-side fetch() and preserve verbatim
   for (const spec of GITHUB_SPANISH_FILES) {
     const response = await fetch(spec.rawUrl, {
-      headers: { 'User-Agent': 'Osmo-Dataset-Importer/1.0' },
+      headers: { 'User-Agent': 'Zekimo-Dataset-Importer/1.0' },
     });
     if (!response.ok) {
       throw new Error(`Failed to fetch ${spec.rawUrl}: HTTP ${response.status}`);

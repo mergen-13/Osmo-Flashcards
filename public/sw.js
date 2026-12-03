@@ -1,5 +1,5 @@
 /*
- * Osmo service worker: makes the app installable and lets it open offline.
+ * Zekimo service worker: makes the app installable and lets it open offline.
  * - Pages: network first, falling back to the saved copy when offline.
  * - App files (JS/CSS/fonts, built with unique names): cache first.
  * - Deck data and pictures: saved the first time they are used, refreshed in the background.

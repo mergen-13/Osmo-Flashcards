@@ -926,7 +926,7 @@ export default function App() {
               e.preventDefault();
               navigateTab('home');
             }}
-            aria-label="Osmo"
+            aria-label="Zekimo"
             className="mb-6 hidden px-3 text-[2rem] leading-none lg:block"
           >
             <OsmoWordmark />
@@ -959,11 +959,11 @@ export default function App() {
             <button
               type="button"
               onClick={() => setDonateOpen(true)}
-              title={t(uiLang, 'Support Osmo', 'Osmo’yu destekle')}
+              title={t(uiLang, 'Support Zekimo', 'Zekimo’yu destekle')}
               className="va-btn-secondary inline-flex items-center justify-center gap-2 px-3 py-2.5 text-sm cursor-pointer"
             >
               <Heart className="h-4 w-4 text-rose-500" fill="currentColor" aria-hidden="true" />
-              <span className="hidden lg:inline">{t(uiLang, 'Support Osmo', 'Destekle')}</span>
+              <span className="hidden lg:inline">{t(uiLang, 'Support Zekimo', 'Destekle')}</span>
             </button>
             <div className="flex items-center gap-2">
               <button
@@ -1013,7 +1013,7 @@ export default function App() {
                 e.preventDefault();
                 navigateTab('home');
               }}
-              aria-label="Osmo"
+              aria-label="Zekimo"
               className="text-2xl leading-none"
             >
               <OsmoWordmark />
@@ -1033,7 +1033,7 @@ export default function App() {
               <button
                 type="button"
                 onClick={() => setDonateOpen(true)}
-                aria-label={t(uiLang, 'Support Osmo', 'Osmo’yu destekle')}
+                aria-label={t(uiLang, 'Support Zekimo', 'Zekimo’yu destekle')}
                 className="inline-flex h-9 w-9 items-center justify-center text-rose-500 cursor-pointer"
               >
                 <Heart className="h-5 w-5" fill="currentColor" aria-hidden="true" />

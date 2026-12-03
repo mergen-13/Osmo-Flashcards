@@ -1,5 +1,5 @@
 # Hindi: Devanagari letters, vowel signs, sound-it-out words, first words.
-# Written for Osmo. Long vowels are ā ī ū; ṭ ḍ ṛ are said with the tongue curled back; a tilde marks a nasal vowel.
+# Written for Zekimo. Long vowels are ā ī ū; ṭ ḍ ṛ are said with the tongue curled back; a tilde marks a nasal vowel.
 @lang hi | Hindi
 @deck alphabet | Hindi letters (Devanagari) | The vowels, then the consonants in their traditional rows. Every consonant carries a built-in short a, which usually falls silent at the end of a word: नाम is nām, not nāma.
 L | अ | a | like a in "about" | अब=ab | now

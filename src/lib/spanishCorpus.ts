@@ -314,7 +314,7 @@ export function splitSpanishCsvByLevel(
 
 export function buildSpanishManifest(
   entries: RawVocabEntry[],
-  sourceName = 'Osmo Spanish A1–C2 Corpus',
+  sourceName = 'Zekimo Spanish A1–C2 Corpus',
 ): SpanishCorpusManifest {
   const levels = {} as Record<CefrLevel, SpanishLevelSummary>;
 

@@ -248,7 +248,7 @@ function pathPoints(el: SVGPathElement | null, n: number): Pt[] {
   });
 }
 
-/** Draw each stroke with your finger or mouse; Osmo checks place, shape and direction. */
+/** Draw each stroke with your finger or mouse; Zekimo checks place, shape and direction. */
 function WritingPractice({ data, uiLang, onExit }: { data: KanjiStrokes; uiLang: UiLanguage; onExit: () => void }) {
   const svgRef = useRef<SVGSVGElement>(null);
   const targetRef = useRef<SVGPathElement>(null);

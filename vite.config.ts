@@ -34,7 +34,7 @@ export default defineConfig(() => {
       rollupOptions: {
         output: {
           // Libraries change rarely: keep them in their own files so returning visitors
-          // only download Osmo's own code after an update.
+          // only download Zekimo's own code after an update.
           manualChunks(id: string) {
             if (!id.includes('node_modules')) return undefined;
             if (/[\\/]node_modules[\\/](react|react-dom|scheduler)[\\/]/.test(id)) return 'vendor-react';

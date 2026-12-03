@@ -1,5 +1,8 @@
-# Builds the site on every push and publishes it to GitHub Pages
-# at https://<user>.github.io/<repo>/ (the newest push wins).
+# Builds the site on every push and publishes it to GitHub Pages (the newest push wins).
+#
+# Address: https://<user>.github.io/<repo>/ by default. To serve it from our own domain, set the
+# repository variable SITE_DOMAIN (Settings → Secrets and variables → Actions → Variables),
+# for example to zekimo.com, AFTER the domain's DNS points at GitHub Pages.
 name: Deploy site
 
 on:
@@ -28,7 +31,7 @@ jobs:
 
       - run: npm run build
         env:
-          VITE_BASE: /${{ github.event.repository.name }}/
+          VITE_BASE: ${{ vars.SITE_DOMAIN && '/' || format('/{0}/', github.event.repository.name) }}
           VITE_DONATE_URL: ${{ vars.VITE_DONATE_URL }}
           VITE_SUPABASE_URL: ${{ vars.VITE_SUPABASE_URL }}
           VITE_SUPABASE_ANON_KEY: ${{ vars.VITE_SUPABASE_ANON_KEY }}
@@ -36,9 +39,11 @@ jobs:
       - name: Publish to the gh-pages branch
         env:
           TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          SITE_DOMAIN: ${{ vars.SITE_DOMAIN }}
         run: |
           cd dist
           touch .nojekyll
+          if [ -n "$SITE_DOMAIN" ]; then echo "$SITE_DOMAIN" > CNAME; fi
           cp index.html 404.html
           git init -q -b gh-pages
           git config user.name "github-actions[bot]"
