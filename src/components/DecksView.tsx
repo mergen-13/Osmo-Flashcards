@@ -878,8 +878,8 @@ export function DecksView({
         <p className="text-sm text-slate-500">
           {t(
             uiLang,
-            'Nothing here matches. Decks made by other learners are in the Community tab.',
-            'Burada eşleşen yok. Başkalarının yaptığı desteler Topluluk sekmesinde.',
+            'Not what you were looking for? Decks made by other learners are in the Community tab.',
+            'Aradığın bu değil mi? Başkalarının yaptığı desteler Topluluk sekmesinde.',
           )}
         </p>
       )}
