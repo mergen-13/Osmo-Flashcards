@@ -44,6 +44,7 @@ import { OsmoWordmark } from './components/OsmoLogo';
 import { Splash } from './components/Splash';
 import { pin, pinKey } from './lib/pins';
 import { DonateModal } from './components/DonateModal';
+import { isNativeApp } from './lib/native';
 import type { GameKind } from './components/GamesView';
 import { AddMenu } from './components/AddMenu';
 import { Onboarding, markOnboarded, needsOnboarding } from './components/Onboarding';
@@ -958,6 +959,8 @@ export default function App() {
           </nav>
 
           <div className="mt-auto flex flex-col gap-2">
+            {/* The store apps may not link to outside payment pages, so this is web-only */}
+            {!isNativeApp && (
             <button
               type="button"
               onClick={() => setDonateOpen(true)}
@@ -967,6 +970,7 @@ export default function App() {
               <Heart className="h-4 w-4 text-rose-500" fill="currentColor" aria-hidden="true" />
               <span className="hidden lg:inline">{t(uiLang, 'Support Zekimo', 'Destekle')}</span>
             </button>
+            )}
             <div className="flex items-center gap-2">
               <button
                 type="button"
@@ -1032,6 +1036,7 @@ export default function App() {
                 <Flame className="h-5 w-5" aria-hidden="true" fill={todayGoalDone ? 'currentColor' : 'none'} />
                 {currentStreak}
               </button>
+              {!isNativeApp && (
               <button
                 type="button"
                 onClick={() => setDonateOpen(true)}
@@ -1040,6 +1045,7 @@ export default function App() {
               >
                 <Heart className="h-5 w-5" fill="currentColor" aria-hidden="true" />
               </button>
+              )}
               <button
                 type="button"
                 onClick={() => setAuthModalOpen(true)}
