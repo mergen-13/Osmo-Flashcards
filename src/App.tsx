@@ -748,6 +748,8 @@ export default function App() {
       publish_status: 'private',
     };
     setWorkspace((prev) => ({ ...prev, entries: [...prev.entries, ...entries], decks: [deck, ...prev.decks] }));
+    // a deck you add shows up on Home straight away (it can be unpinned there)
+    pin(pinKey('deck', localId));
     if (cd.owner_id !== 'featured') void countDeckAdd(cd.id);
   };
 

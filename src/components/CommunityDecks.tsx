@@ -148,7 +148,7 @@ export function CommunityDecks({
                         type="button"
                         onClick={() => {
                           onImportCommunityDeck(cd);
-                          setStatusMsg(t(uiLang, `“${cd.title}” added to your decks.`, `“${cd.title}” destelerine eklendi.`));
+                          setStatusMsg(t(uiLang, `“${cd.title}” added to your Home screen.`, `“${cd.title}” ana ekranına eklendi.`));
                         }}
                         className="va-btn-primary inline-flex items-center gap-1.5 px-3.5 py-2 text-xs font-semibold cursor-pointer"
                       >
